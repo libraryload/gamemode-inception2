@@ -1,0 +1,30 @@
+[7/20/2025 1:30:10 AM] [WARNING] mysql_connect: no password specified
+[7/20/2025 1:43:58 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 1:47:11 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 2:37:26 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 3:19:36 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 3:23:26 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 3:23:26 PM] [WARNING] duplicate connection detected: handle id 1 already exists with host = 'localhost', username = 'root' and database = 'test'
+[7/20/2025 4:21:22 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:20:16 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:28:06 PM] [ERROR] error #1064 while executing query "SELECT ID, Stage, VIP,Model,Km,BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'": You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[7/20/2025 8:28:08 PM] [ERROR] error #1064 while executing query "SELECT ID, Stage, VIP,Model,Km,BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'": You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[7/20/2025 8:28:20 PM] [ERROR] error #1064 while executing query "SELECT ID, Stage, VIP,Model,Km,BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'": You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[7/20/2025 8:31:39 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:31:39 PM] [WARNING] duplicate connection detected: handle id 1 already exists with host = 'localhost', username = 'root' and database = 'test'
+[7/20/2025 8:32:11 PM] [ERROR] error #1064 while executing query "SELECT ID, Stage, VIP, `Model`, Km, BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'": You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[7/20/2025 8:33:58 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:33:58 PM] [WARNING] duplicate connection detected: handle id 1 already exists with host = 'localhost', username = 'root' and database = 'test'
+[7/20/2025 8:35:10 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:37:11 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:37:34 PM] [ERROR] error #1064 while executing query "SELECT ID, Stage, VIP, Model, Km, BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'": You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[7/20/2025 8:38:56 PM] [ERROR] error #1064 while executing query "SELECT ID, Stage, VIP, Model, Km, BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'": You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[7/20/2025 8:39:25 PM] [ERROR] error #1064 while executing query "SELECT ID, Stage, VIP, Model, Km, BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'": You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[7/20/2025 8:40:30 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:43:47 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:43:47 PM] [WARNING] duplicate connection detected: handle id 1 already exists with host = 'localhost', username = 'root' and database = 'test'
+[7/20/2025 8:47:10 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 8:47:10 PM] [WARNING] duplicate connection detected: handle id 1 already exists with host = 'localhost', username = 'root' and database = 'test'
+[7/20/2025 8:54:33 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 9:02:21 PM] [WARNING] mysql_connect: no password specified
+[7/20/2025 9:02:21 PM] [WARNING] duplicate connection detected: handle id 1 already exists with host = 'localhost', username = 'root' and database = 'test'

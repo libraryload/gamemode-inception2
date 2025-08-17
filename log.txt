@@ -1,0 +1,1928 @@
+Starting open.mp server (1.2.0.2670) from commit 41ebf182bf73dc9cb11841bfe6b0179ba31f9dd5
+Loading component Actors.dll
+	Successfully loaded component Actors (1.2.0.2670) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.2.0.2670) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.2.0.2670) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.2.0.2670) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.2.0.2670) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.2.0.2670) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.2.0.2670) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.2.0.2670) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.2.0.2670) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.2.0.2670) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.2.0.2670) with UID 621e219eb97ee0b2
+Loading component Objects.dll
+	Successfully loaded component Objects (1.2.0.2670) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.2.0.2670) with UID 78906cd9f19c36a6
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.2.0.2670) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.2.0.2670) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.2.0.2670) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.2.0.2670) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.2.0.2670) with UID 2ad8124c5ea257a3
+Loading component Unicode.dll
+	Successfully loaded component Unicode (1.2.0.2670) with UID 8ffb446f8353922b
+Loading component Variables.dll
+	Successfully loaded component Variables (1.2.0.2670) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.2.0.2670) with UID 3f1f62ee9e22ab19
+Loaded 22 component(s) from C:\Users\eloquence\Desktop\inception\components
+Parsing unknown legacy option long_call_time
+[2025-07-20T20:36:43+0300] [Info] 
+[2025-07-20T20:36:43+0300] [Info]  ===============================
+[2025-07-20T20:36:43+0300] [Info] 
+[2025-07-20T20:36:43+0300] [Info]      sscanf component loaded.   
+[2025-07-20T20:36:43+0300] [Info] 
+[2025-07-20T20:36:43+0300] [Info]          Version: 2.13.8
+[2025-07-20T20:36:43+0300] [Info] 
+[2025-07-20T20:36:43+0300] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2025-07-20T20:36:43+0300] [Info] 
+[2025-07-20T20:36:43+0300] [Info]  ===============================
+[2025-07-20T20:36:43+0300] [Info] 
+[2025-07-20T20:36:43+0300] [Info] Loading plugin: mysql
+[2025-07-20T20:36:43+0300] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2025-07-20T20:36:43+0300] [Info] Loading plugin: crashdetect
+[2025-07-20T20:36:43+0300] [Info]   CrashDetect plugin 4.21
+[2025-07-20T20:36:43+0300] [Info] Loading plugin: streamer
+[2025-07-20T20:36:43+0300] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2025-07-20T20:36:43+0300] [Info] Loading plugin: profiler
+[2025-07-20T20:36:43+0300] [Info]   Profiler plugin 2.15.3
+[2025-07-20T20:36:43+0300] [Info] Loading plugin: mapandreas
+[2025-07-20T20:36:43+0300] [Info] Loading plugin: ColAndreas
+[2025-07-20T20:36:43+0300] [Info] *********************
+[2025-07-20T20:36:43+0300] [Info] ** Created By:     **
+[2025-07-20T20:36:43+0300] [Info] ** [uL]Chris42O    **
+[2025-07-20T20:36:43+0300] [Info] ** [uL]Slice       **
+[2025-07-20T20:36:43+0300] [Info] ** [uL]Pottus      **
+[2025-07-20T20:36:43+0300] [Info] *********************
+[2025-07-20T20:37:08+0300] [Info] Loaded collision data.
+[2025-07-20T20:37:08+0300] [Info] *********************
+[2025-07-20T20:37:09+0300] [Info]   ColAndreas Loaded
+[2025-07-20T20:37:09+0300] [Info]    v1.4.0
+[2025-07-20T20:37:09+0300] [Info] *********************
+[2025-07-20T20:37:09+0300] [Info] Loading plugin: CTime
+[2025-07-20T20:37:09+0300] [Info]   CTime Plugin v0.1.0.1 by RyDeR` loaded
+[2025-07-20T20:37:09+0300] [Info]  
+[2025-07-20T20:37:09+0300] [Info]  
+[2025-07-20T20:37:09+0300] [Info]          ==============================================================
+[2025-07-20T20:37:09+0300] [Info]          |                                                            |
+[2025-07-20T20:37:09+0300] [Info]          |                                                            |
+[2025-07-20T20:37:09+0300] [Info]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[2025-07-20T20:37:09+0300] [Info]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[2025-07-20T20:37:09+0300] [Info]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[2025-07-20T20:37:09+0300] [Info]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[2025-07-20T20:37:09+0300] [Info]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:37:09+0300] [Info]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[2025-07-20T20:37:09+0300] [Info]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[2025-07-20T20:37:09+0300] [Info]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[2025-07-20T20:37:09+0300] [Info]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[2025-07-20T20:37:09+0300] [Info]          |                                                            |
+[2025-07-20T20:37:09+0300] [Info]          |                                                            |
+[2025-07-20T20:37:09+0300] [Info]          |                      (c) 2021 MPL v1.1                     |
+[2025-07-20T20:37:09+0300] [Info]          |            Alex "Y_Less" Cole and contributors.            |
+[2025-07-20T20:37:09+0300] [Info]          |                                                            |
+[2025-07-20T20:37:09+0300] [Info]          |                                                            |
+[2025-07-20T20:37:09+0300] [Info]          ==============================================================
+[2025-07-20T20:37:09+0300] [Info]  
+[2025-07-20T20:37:09+0300] [Info]  
+[2025-07-20T20:37:09+0300] [Info]  ========================================== 
+[2025-07-20T20:37:09+0300] [Info]  |                                        | 
+[2025-07-20T20:37:09+0300] [Info]  |  Missing YSI scriptfiles directories:  | 
+[2025-07-20T20:37:09+0300] [Info]  |                                        | 
+[2025-07-20T20:37:09+0300] [Info]  |      /scriptfiles/YSI/fixes/           | 
+[2025-07-20T20:37:09+0300] [Info]  |      /scriptfiles/YSI/temp/            | 
+[2025-07-20T20:37:09+0300] [Info]  |                                        | 
+[2025-07-20T20:37:09+0300] [Info]  ========================================== 
+[2025-07-20T20:37:09+0300] [Info]  |                                        | 
+[2025-07-20T20:37:09+0300] [Info]  |   Generating code, this may take a     | 
+[2025-07-20T20:37:09+0300] [Info]  |  little bit of time.  Note that this   | 
+[2025-07-20T20:37:09+0300] [Info]  |  code generation works best with the   | 
+[2025-07-20T20:37:09+0300] [Info]  |     JIT plugin, which you are not      | 
+[2025-07-20T20:37:09+0300] [Info]  |     currently using.  Get it here:     | 
+[2025-07-20T20:37:09+0300] [Info]  |                                        | 
+[2025-07-20T20:37:09+0300] [Info]  |       https://git.io/jit-plugin        | 
+[2025-07-20T20:37:09+0300] [Info]  |                                        | 
+[2025-07-20T20:37:09+0300] [Info]  |             Please wait...             | 
+[2025-07-20T20:37:10+0300] [Info]  |                                        | 
+[2025-07-20T20:37:10+0300] [Info]  |             Done in 1163ms!            | 
+[2025-07-20T20:37:10+0300] [Info]  |                                        | 
+[2025-07-20T20:37:10+0300] [Info]  ========================================== 
+[2025-07-20T20:37:10+0300] [Info] *** YSI Info: Script ID: 1
+[2025-07-20T20:37:10+0300] [Info]  |                                        | 
+[2025-07-20T20:37:10+0300] [Info]  | Server:      open.mp 1.2.0.2670 (W)    | 
+[2025-07-20T20:37:10+0300] [Info]  | Started:     20 Jul 2025 - 20:37:09    | 
+[2025-07-20T20:37:10+0300] [Info]  |                                        | 
+[2025-07-20T20:37:10+0300] [Info]  | Compiler:    3.10.11 (Windows)         | 
+[2025-07-20T20:37:10+0300] [Info]  | Includes:    open.mp v037030           | 
+[2025-07-20T20:37:10+0300] [Info]  | Codepage:    <none>                    | 
+[2025-07-20T20:37:10+0300] [Info]  | Built:       20 Jul 2025 - 20:36:29    | 
+[2025-07-20T20:37:10+0300] [Info]  |                                        | 
+[2025-07-20T20:37:10+0300] [Info]  | YSI:         v05.10.0006               | 
+[2025-07-20T20:37:10+0300] [Info]  | Master:      1                         | 
+[2025-07-20T20:37:10+0300] [Info]  |                                        | 
+[2025-07-20T20:37:10+0300] [Info]  | JIT:         <none>                    | 
+[2025-07-20T20:37:10+0300] [Info]  | Crashdetect: <found>                   | 
+[2025-07-20T20:37:10+0300] [Info]  |                                        | 
+[2025-07-20T20:37:10+0300] [Info]  ========================================== 
+[2025-07-20T20:37:10+0300] [Info]  
+[2025-07-20T20:37:10+0300] [Info]  
+[2025-07-20T20:37:10+0300] [Info] Loading Map.
+[2025-07-20T20:37:11+0300] [Info] Loaded Map.                             
+[2025-07-20T20:37:11+0300] [Info] [MYSQL] Conexiunea cu baza de date a fost stabilita.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1582.00 and -1598.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1284.00 and -1296.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1027.00 and -1075.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1435.00 and -1443.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1361.00 and -1377.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1238.00 and -1250.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1670.00 and -1718.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1268.00 and -1276.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1927.00 and -1943.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1952.00 and -1964.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1850.00 and -1898.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Warning] Gangzone Y co-ordinates -1924.00 and -1932.00 out of order, inverting.
+[2025-07-20T20:37:11+0300] [Info] [script] 30 turfs loaded
+[2025-07-20T20:37:11+0300] [Info] [profiler] Attached profiler to gamemodes/main
+[2025-07-20T20:37:11+0300] [Info] [profiler] Started profiling gamemodes/main
+[2025-07-20T20:37:11+0300] [Info] Legacy Network started on port 7777
+[2025-07-20T20:37:11+0300] [Info] [script] 30 society loaded 
+[2025-07-20T20:37:11+0300] [Info] [script] 4 shop vehicle accessories
+[2025-07-20T20:37:11+0300] [Info] [script] 4 rent cars loaded 
+[2025-07-20T20:37:11+0300] [Info] [script] 100 accesory loaded
+[2025-07-20T20:37:11+0300] [Info] [script] skins loaded 129
+[2025-07-20T20:37:11+0300] [Info] [script] Au fost incarcate 71 cuvinte interzise din tabel.
+[2025-07-20T20:37:11+0300] [Info] [script] 25 houses loaded.
+[2025-07-20T20:37:11+0300] [Info] [script] Businesses loaded: 30
+[2025-07-20T20:37:11+0300] [Info] [script] Total clanturf-uri incarcate: 13.
+[2025-07-20T20:37:11+0300] [Info] [script] Total clan-uri incarcate: 0.
+[2025-07-20T20:37:11+0300] [Info] [script] 50 billboard loaded 
+[2025-07-20T20:37:11+0300] [Info] [script] eat stand loaded 2
+[2025-07-20T20:37:11+0300] [Info] [script] Rute loaded: 13
+[2025-07-20T20:37:11+0300] [Info] [script] Shop item loaded: 37
+[2025-07-20T20:37:11+0300] [Info] [script] Custom interior loaded: 35
+[2025-07-20T20:37:11+0300] [Info] [script] Shop furniture loaded: 81
+[2025-07-20T20:37:11+0300] [Info] [script] Shop decoration loaded: 43
+[2025-07-20T20:37:11+0300] [Info] [script] 22 price server loaded
+[2025-07-20T20:37:11+0300] [Info] [script] 29 report server loaded
+[2025-07-20T20:37:11+0300] [Info] [script] 25 system server loaded
+[2025-07-20T20:37:11+0300] [Info] [script] 9 faction get vehicles.
+[2025-07-20T20:37:11+0300] [Info] [script] House furniture loaded: 0
+[2025-07-20T20:37:11+0300] [Info] [script] House decoration loaded: 0
+[2025-07-20T20:37:15+0300] [Info] [connection] incoming connection: 127.0.0.1:60643 id: 0
+[2025-07-20T20:37:15+0300] [Info] [join] ionut1337 has joined the server (0:127.0.0.1)
+[2025-07-20T20:37:19+0300] [Info] player tutorial 2
+[2025-07-20T20:37:21+0300] [Info] Couldn't announce legacy network to open.mp list.
+[2025-07-20T20:37:21+0300] [Info] 	[Server Error] Status: 406
+[2025-07-20T20:37:21+0300] [Info] 	[Server Error] Message: {"error":"failed to query server: socket read timed out"}
+[2025-07-20T20:37:21+0300] [Info] This won't affect the server's behaviour.
+[2025-07-20T20:37:34+0300] [Info] ----------
+[2025-07-20T20:37:34+0300] [Info] Error ID: 1064, Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[2025-07-20T20:37:34+0300] [Info] Callback: get_car_market
+[2025-07-20T20:37:34+0300] [Info] gQuery: SELECT ID, Stage, VIP, Model, Km, BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'
+[2025-07-20T20:37:34+0300] [Info] ----------
+[2025-07-20T20:37:36+0300] [Info] [chat] [ionut1337]: asd
+[2025-07-20T20:38:50+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.172693
+[2025-07-20T20:38:50+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.179907
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.186046
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.184211
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.194248
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.181955
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.186865
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.091056, vel z: 0.181592
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.093130, vel z: 0.011044
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Speed: 201, speed x, y: 197, vel z: -0.200000, pos diff z: -0.021442, old speed: 194
+[2025-07-20T20:38:51+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.093449, vel z: -0.206668
+[2025-07-20T20:38:56+0300] [Info] ----------
+[2025-07-20T20:38:56+0300] [Info] Error ID: 1064, Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[2025-07-20T20:38:56+0300] [Info] Callback: get_car_market
+[2025-07-20T20:38:56+0300] [Info] gQuery: SELECT ID, Stage, VIP, Model, Km, BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'
+[2025-07-20T20:38:56+0300] [Info] ----------
+[2025-07-20T20:39:25+0300] [Info] ----------
+[2025-07-20T20:39:25+0300] [Info] Error ID: 1064, Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM cars WHERE Userid = '1' AND Type != '4'' at line 1
+[2025-07-20T20:39:25+0300] [Info] Callback: get_car_market
+[2025-07-20T20:39:25+0300] [Info] gQuery: SELECT ID, Stage, VIP, Model, Km, BuyTime, Rainbow, Neon, Mod FROM cars WHERE Userid = '1' AND Type != '4'
+[2025-07-20T20:39:25+0300] [Info] ----------
+[2025-07-20T20:39:28+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T20:39:28+0300] [Info] [debug]  Stack pointer (STK) is 0x20075F0, heap pointer (HEA) is 0x200779C
+[2025-07-20T20:39:28+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:39:28+0300] [Info] [debug] #0 001262c0 in public get_skin_market (0) in <unknown>
+[2025-07-20T20:40:10+0300] [Info] [debug] Server received interrupt signal
+[2025-07-20T20:40:10+0300] [Info] [debug] Native backtrace:
+[2025-07-20T20:40:10+0300] [Info] [debug] #0 77ae196c in ?? () in C:\Windows\SYSTEM32\ntdll.dll
+[2025-07-20T20:40:10+0300] [Info] [debug] #1 769e2edf in ?? () in C:\Windows\System32\KERNELBASE.dll
+[2025-07-20T20:40:10+0300] [Info] [debug] #2 71eb5844 in ?? () in C:\Windows\SYSTEM32\MSVCP140.dll
+[2025-07-20T20:40:10+0300] [Info] [debug] #3 003c59e9 in ?? () in omp-server.exe
+[2025-07-20T20:40:10+0300] [Info] [debug] #4 0031fc69 in ?? () in omp-server.exe
+[2025-07-20T20:40:10+0300] [Info] [debug] #5 003192a6 in ?? () in omp-server.exe
+[2025-07-20T20:40:10+0300] [Info] [debug] #6 0053ea90 in ?? () in omp-server.exe
+[2025-07-20T20:40:10+0300] [Info] [debug] #7 766cfa29 in ?? () in C:\Windows\System32\KERNEL32.DLL
+[2025-07-20T20:40:10+0300] [Info] [debug] #8 77ad75f4 in ?? () in C:\Windows\SYSTEM32\ntdll.dll
+[2025-07-20T20:40:10+0300] [Info] [debug] #9 77ad75c4 in ?? () in C:\Windows\SYSTEM32\ntdll.dll
+[2025-07-20T20:40:10+0300] [Info]  
+[2025-07-20T20:40:10+0300] [Info] --------------------------------------
+[2025-07-20T20:40:10+0300] [Info]  Statistics anticheat AC
+[2025-07-20T20:40:10+0300] [Info]  Detected and prevented:
+[2025-07-20T20:40:10+0300] [Info]   11 cheating attempts
+[2025-07-20T20:40:10+0300] [Info]   0 hacking attempts
+[2025-07-20T20:40:10+0300] [Info]   0 crashing attempts
+[2025-07-20T20:40:10+0300] [Info]   0 flooding attempts
+[2025-07-20T20:40:10+0300] [Info]   0 attacks
+[2025-07-20T20:40:10+0300] [Info]  Total detected and punished 11 cheaters
+[2025-07-20T20:40:10+0300] [Info] --------------------------------------
+
+[2025-07-20T20:40:10+0300] [Info] [profiler] Stopped profiling gamemodes/main
+[2025-07-20T20:40:10+0300] [Info] [profiler] Dumping profiling statistics for gamemodes/main
+[2025-07-20T20:40:10+0300] [Info] [profiler] Total functions logged: 76 (native: 0, public: 76, other: 0)
+[2025-07-20T20:40:10+0300] [Info] [profiler] Total function calls logged: 2309
+[2025-07-20T20:40:10+0300] [Info] [profiler] Writing profile to gamemodes/main-profile.html
+[2025-07-20T20:40:10+0300] [Info]   CTime Plugin v0.1.0.1 by RyDeR` unloaded
+[2025-07-20T20:40:10+0300] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2025-07-20T20:40:10+0300] [Info] plugin.mysql: Unloading plugin...
+[2025-07-20T20:40:10+0300] [Info] plugin.mysql: Plugin unloaded.
+[2025-07-20T20:40:10+0300] [Info] *********************
+[2025-07-20T20:40:10+0300] [Info] *ColAndreas Unloaded*
+[2025-07-20T20:40:10+0300] [Info] *********************
+[2025-07-20T20:40:10+0300] [Info] 
+[2025-07-20T20:40:10+0300] [Info]  ===============================
+[2025-07-20T20:40:10+0300] [Info] 
+[2025-07-20T20:40:10+0300] [Info]     sscanf component unloaded.  
+[2025-07-20T20:40:10+0300] [Info] 
+[2025-07-20T20:40:10+0300] [Info]  ===============================
+[2025-07-20T20:40:10+0300] [Info] 
+Starting open.mp server (1.2.0.2670) from commit 41ebf182bf73dc9cb11841bfe6b0179ba31f9dd5
+Loading component Actors.dll
+	Successfully loaded component Actors (1.2.0.2670) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.2.0.2670) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.2.0.2670) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.2.0.2670) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.2.0.2670) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.2.0.2670) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.2.0.2670) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.2.0.2670) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.2.0.2670) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.2.0.2670) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.2.0.2670) with UID 621e219eb97ee0b2
+Loading component Objects.dll
+	Successfully loaded component Objects (1.2.0.2670) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.2.0.2670) with UID 78906cd9f19c36a6
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.2.0.2670) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.2.0.2670) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.2.0.2670) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.2.0.2670) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.2.0.2670) with UID 2ad8124c5ea257a3
+Loading component Unicode.dll
+	Successfully loaded component Unicode (1.2.0.2670) with UID 8ffb446f8353922b
+Loading component Variables.dll
+	Successfully loaded component Variables (1.2.0.2670) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.2.0.2670) with UID 3f1f62ee9e22ab19
+Loaded 22 component(s) from C:\Users\eloquence\Desktop\inception\components
+Parsing unknown legacy option long_call_time
+[2025-07-20T20:40:14+0300] [Info] 
+[2025-07-20T20:40:14+0300] [Info]  ===============================
+[2025-07-20T20:40:14+0300] [Info] 
+[2025-07-20T20:40:14+0300] [Info]      sscanf component loaded.   
+[2025-07-20T20:40:14+0300] [Info] 
+[2025-07-20T20:40:14+0300] [Info]          Version: 2.13.8
+[2025-07-20T20:40:14+0300] [Info] 
+[2025-07-20T20:40:14+0300] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2025-07-20T20:40:14+0300] [Info] 
+[2025-07-20T20:40:14+0300] [Info]  ===============================
+[2025-07-20T20:40:14+0300] [Info] 
+[2025-07-20T20:40:14+0300] [Info] Loading plugin: mysql
+[2025-07-20T20:40:14+0300] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2025-07-20T20:40:14+0300] [Info] Loading plugin: crashdetect
+[2025-07-20T20:40:14+0300] [Info]   CrashDetect plugin 4.21
+[2025-07-20T20:40:14+0300] [Info] Loading plugin: streamer
+[2025-07-20T20:40:14+0300] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2025-07-20T20:40:14+0300] [Info] Loading plugin: profiler
+[2025-07-20T20:40:14+0300] [Info]   Profiler plugin 2.15.3
+[2025-07-20T20:40:14+0300] [Info] Loading plugin: mapandreas
+[2025-07-20T20:40:14+0300] [Info] Loading plugin: ColAndreas
+[2025-07-20T20:40:14+0300] [Info] *********************
+[2025-07-20T20:40:14+0300] [Info] ** Created By:     **
+[2025-07-20T20:40:14+0300] [Info] ** [uL]Chris42O    **
+[2025-07-20T20:40:14+0300] [Info] ** [uL]Slice       **
+[2025-07-20T20:40:14+0300] [Info] ** [uL]Pottus      **
+[2025-07-20T20:40:14+0300] [Info] *********************
+[2025-07-20T20:40:24+0300] [Info] Loaded collision data.
+[2025-07-20T20:40:24+0300] [Info] *********************
+[2025-07-20T20:40:24+0300] [Info]   ColAndreas Loaded
+[2025-07-20T20:40:24+0300] [Info]    v1.4.0
+[2025-07-20T20:40:24+0300] [Info] *********************
+[2025-07-20T20:40:24+0300] [Info] Loading plugin: CTime
+[2025-07-20T20:40:24+0300] [Info]   CTime Plugin v0.1.0.1 by RyDeR` loaded
+[2025-07-20T20:40:25+0300] [Info]  
+[2025-07-20T20:40:25+0300] [Info]  
+[2025-07-20T20:40:25+0300] [Info]          ==============================================================
+[2025-07-20T20:40:25+0300] [Info]          |                                                            |
+[2025-07-20T20:40:25+0300] [Info]          |                                                            |
+[2025-07-20T20:40:25+0300] [Info]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[2025-07-20T20:40:25+0300] [Info]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[2025-07-20T20:40:25+0300] [Info]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[2025-07-20T20:40:25+0300] [Info]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[2025-07-20T20:40:25+0300] [Info]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:40:25+0300] [Info]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[2025-07-20T20:40:25+0300] [Info]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[2025-07-20T20:40:25+0300] [Info]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[2025-07-20T20:40:25+0300] [Info]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[2025-07-20T20:40:25+0300] [Info]          |                                                            |
+[2025-07-20T20:40:25+0300] [Info]          |                                                            |
+[2025-07-20T20:40:25+0300] [Info]          |                      (c) 2021 MPL v1.1                     |
+[2025-07-20T20:40:25+0300] [Info]          |            Alex "Y_Less" Cole and contributors.            |
+[2025-07-20T20:40:25+0300] [Info]          |                                                            |
+[2025-07-20T20:40:25+0300] [Info]          |                                                            |
+[2025-07-20T20:40:25+0300] [Info]          ==============================================================
+[2025-07-20T20:40:25+0300] [Info]  
+[2025-07-20T20:40:25+0300] [Info]  
+[2025-07-20T20:40:25+0300] [Info]  ========================================== 
+[2025-07-20T20:40:25+0300] [Info]  |                                        | 
+[2025-07-20T20:40:25+0300] [Info]  |  Missing YSI scriptfiles directories:  | 
+[2025-07-20T20:40:25+0300] [Info]  |                                        | 
+[2025-07-20T20:40:25+0300] [Info]  |      /scriptfiles/YSI/fixes/           | 
+[2025-07-20T20:40:25+0300] [Info]  |      /scriptfiles/YSI/temp/            | 
+[2025-07-20T20:40:25+0300] [Info]  |                                        | 
+[2025-07-20T20:40:25+0300] [Info]  ========================================== 
+[2025-07-20T20:40:25+0300] [Info]  |                                        | 
+[2025-07-20T20:40:25+0300] [Info]  |   Generating code, this may take a     | 
+[2025-07-20T20:40:25+0300] [Info]  |  little bit of time.  Note that this   | 
+[2025-07-20T20:40:25+0300] [Info]  |  code generation works best with the   | 
+[2025-07-20T20:40:25+0300] [Info]  |     JIT plugin, which you are not      | 
+[2025-07-20T20:40:25+0300] [Info]  |     currently using.  Get it here:     | 
+[2025-07-20T20:40:25+0300] [Info]  |                                        | 
+[2025-07-20T20:40:25+0300] [Info]  |       https://git.io/jit-plugin        | 
+[2025-07-20T20:40:25+0300] [Info]  |                                        | 
+[2025-07-20T20:40:25+0300] [Info]  |             Please wait...             | 
+[2025-07-20T20:40:28+0300] [Info]  |                                        | 
+[2025-07-20T20:40:28+0300] [Info]  |             Done in 3322ms!            | 
+[2025-07-20T20:40:28+0300] [Info]  |                                        | 
+[2025-07-20T20:40:28+0300] [Info]  ========================================== 
+[2025-07-20T20:40:28+0300] [Info] *** YSI Info: Script ID: 1
+[2025-07-20T20:40:29+0300] [Info]  |                                        | 
+[2025-07-20T20:40:29+0300] [Info]  | Server:      open.mp 1.2.0.2670 (W)    | 
+[2025-07-20T20:40:29+0300] [Info]  | Started:     20 Jul 2025 - 20:40:25    | 
+[2025-07-20T20:40:29+0300] [Info]  |                                        | 
+[2025-07-20T20:40:29+0300] [Info]  | Compiler:    3.10.11 (Windows)         | 
+[2025-07-20T20:40:29+0300] [Info]  | Includes:    open.mp v037030           | 
+[2025-07-20T20:40:29+0300] [Info]  | Codepage:    <none>                    | 
+[2025-07-20T20:40:29+0300] [Info]  | Built:       20 Jul 2025 - 20:40:02    | 
+[2025-07-20T20:40:29+0300] [Info]  |                                        | 
+[2025-07-20T20:40:29+0300] [Info]  | YSI:         v05.10.0006               | 
+[2025-07-20T20:40:29+0300] [Info]  | Master:      1                         | 
+[2025-07-20T20:40:29+0300] [Info]  |                                        | 
+[2025-07-20T20:40:29+0300] [Info]  | JIT:         <none>                    | 
+[2025-07-20T20:40:29+0300] [Info]  | Crashdetect: <found>                   | 
+[2025-07-20T20:40:29+0300] [Info]  |                                        | 
+[2025-07-20T20:40:29+0300] [Info]  ========================================== 
+[2025-07-20T20:40:29+0300] [Info]  
+[2025-07-20T20:40:29+0300] [Info]  
+[2025-07-20T20:40:29+0300] [Info] Loading Map.
+[2025-07-20T20:40:30+0300] [Info] Loaded Map.                             
+[2025-07-20T20:40:30+0300] [Info] [MYSQL] Conexiunea cu baza de date a fost stabilita.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1582.00 and -1598.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1284.00 and -1296.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1027.00 and -1075.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1435.00 and -1443.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1361.00 and -1377.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1238.00 and -1250.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1670.00 and -1718.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1268.00 and -1276.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1927.00 and -1943.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1952.00 and -1964.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1850.00 and -1898.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Warning] Gangzone Y co-ordinates -1924.00 and -1932.00 out of order, inverting.
+[2025-07-20T20:40:30+0300] [Info] [script] 30 turfs loaded
+[2025-07-20T20:40:30+0300] [Info] [profiler] Attached profiler to gamemodes/main
+[2025-07-20T20:40:30+0300] [Info] [profiler] Started profiling gamemodes/main
+[2025-07-20T20:40:30+0300] [Info] Legacy Network started on port 7777
+[2025-07-20T20:40:30+0300] [Info] [script] 30 society loaded 
+[2025-07-20T20:40:30+0300] [Info] [script] 4 shop vehicle accessories
+[2025-07-20T20:40:30+0300] [Info] [script] 4 rent cars loaded 
+[2025-07-20T20:40:30+0300] [Info] [script] 100 accesory loaded
+[2025-07-20T20:40:30+0300] [Info] [script] skins loaded 129
+[2025-07-20T20:40:30+0300] [Info] [script] Au fost incarcate 71 cuvinte interzise din tabel.
+[2025-07-20T20:40:30+0300] [Info] [script] 25 houses loaded.
+[2025-07-20T20:40:30+0300] [Info] [script] Businesses loaded: 30
+[2025-07-20T20:40:30+0300] [Info] [script] Total clanturf-uri incarcate: 13.
+[2025-07-20T20:40:30+0300] [Info] [script] Total clan-uri incarcate: 0.
+[2025-07-20T20:40:30+0300] [Info] [script] 50 billboard loaded 
+[2025-07-20T20:40:30+0300] [Info] [script] eat stand loaded 2
+[2025-07-20T20:40:30+0300] [Info] [script] Rute loaded: 13
+[2025-07-20T20:40:30+0300] [Info] [script] Shop item loaded: 37
+[2025-07-20T20:40:30+0300] [Info] [script] Custom interior loaded: 35
+[2025-07-20T20:40:30+0300] [Info] [script] Shop furniture loaded: 81
+[2025-07-20T20:40:30+0300] [Info] [script] Shop decoration loaded: 43
+[2025-07-20T20:40:30+0300] [Info] [script] 22 price server loaded
+[2025-07-20T20:40:30+0300] [Info] [script] 29 report server loaded
+[2025-07-20T20:40:31+0300] [Info] [script] 25 system server loaded
+[2025-07-20T20:40:31+0300] [Info] [script] 9 faction get vehicles.
+[2025-07-20T20:40:31+0300] [Info] [script] House furniture loaded: 0
+[2025-07-20T20:40:31+0300] [Info] [script] House decoration loaded: 0
+[2025-07-20T20:40:40+0300] [Info] Couldn't announce legacy network to open.mp list.
+[2025-07-20T20:40:40+0300] [Info] 	[Server Error] Status: 406
+[2025-07-20T20:40:40+0300] [Info] 	[Server Error] Message: {"error":"failed to query server: socket read timed out"}
+[2025-07-20T20:40:40+0300] [Info] This won't affect the server's behaviour.
+[2025-07-20T20:41:10+0300] [Info] [connection] incoming connection: 127.0.0.1:58230 id: 0
+[2025-07-20T20:41:10+0300] [Info] [join] ionut1337 has joined the server (0:127.0.0.1)
+[2025-07-20T20:41:15+0300] [Info] player tutorial 2
+[2025-07-20T20:41:22+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.175822
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.174597
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.066714, vel z: 0.170739
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.083109, vel z: 0.185732
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Speed: 195, speed x, y: 192, vel z: 0.172529, pos diff z: 0.254890, old speed: 197
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.094566, vel z: 0.200000
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.061096, vel z: 0.154990
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Speed: 196, speed x, y: 193, vel z: 0.178884, pos diff z: 0.282703, old speed: 198
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.068010, vel z: 0.164401
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.089309, vel z: 0.193535
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.079444, vel z: 0.194002
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Speed: 197, speed x, y: 194, vel z: 0.194002, pos diff z: 0.251880, old speed: 194
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.072789, vel z: 0.191712
+[2025-07-20T20:41:23+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.076285, vel z: 0.200000
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Speed: 194, speed x, y: 191, vel z: 0.186673, pos diff z: 0.275489, old speed: 196
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.076172, vel z: 0.200000
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.070566, vel z: 0.192173
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Speed: 191, speed x, y: 189, vel z: 0.166716, pos diff z: 0.354333, old speed: 194
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.042955, vel z: 0.153728
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.045602, vel z: 0.155502
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.055321, vel z: 0.163083
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Speed: 191, speed x, y: 189, vel z: 0.163083, pos diff z: 0.277248, old speed: 194
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.083893, vel z: 0.195380
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.054952, vel z: 0.155897
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Speed: 196, speed x, y: 194, vel z: 0.189401, pos diff z: 0.281772, old speed: 191
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.058844, vel z: 0.161269
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.067148, vel z: 0.172991
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Speed: 197, speed x, y: 194, vel z: 0.194459, pos diff z: 0.222366, old speed: 191
+[2025-07-20T20:41:24+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.070135, vel z: 0.177078
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.043239, vel z: 0.139906
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.059870, vel z: 0.163965
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Speed: 192, speed x, y: 190, vel z: 0.163965, pos diff z: 0.191532, old speed: 194
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.058770, vel z: 0.162169
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.077889, vel z: 0.188945
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Speed: 194, speed x, y: 192, vel z: 0.177532, pos diff z: 0.225467, old speed: 196
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.049607, vel z: 0.150104
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.016543, vel z: 0.103402
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.991577, vel z: 0.066940
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.061104, vel z: 0.167140
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.060858, vel z: 0.167118
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Speed: 197, speed x, y: 194, vel z: 0.194001, pos diff z: 0.215293, old speed: 193
+[2025-07-20T20:41:25+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.050680, vel z: 0.153689
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.061177, vel z: 0.168484
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Speed: 195, speed x, y: 192, vel z: 0.180726, pos diff z: 0.392902, old speed: 198
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.060192, vel z: 0.167137
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.064127, vel z: 0.172558
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.073774, vel z: 0.185748
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Speed: 195, speed x, y: 193, vel z: 0.185748, pos diff z: 0.399356, old speed: 189
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 4.333874, vel z: 0.800000
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Speed: 790, old speed: 192
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 4.325630, vel z: 0.800000
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Speed: 789, old speed: 709
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 4.317778, vel z: 0.800000
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Speed: 787, old speed: 721
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Speed: 759, speed x, y: 758, vel z: 0.238081, pos diff z: 0.202369, old speed: 787
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 3.944406, vel z: 0.199945
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Dist: 108.685501, dist set: 247.992126, acSet[7]: -1, speed: 668, old pos x, y: 1090.098754, -1653.727050
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 3.578021, vel z: 0.147724
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Speed: 606, speed x, y: 606, vel z: 0.117469, pos diff z: 0.196689, old speed: 626
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.070665, vel z: 0.016479
+[2025-07-20T20:41:26+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.044003, vel z: -0.016628
+[2025-07-20T20:41:27+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.018639, vel z: -0.048951
+[2025-07-20T20:41:27+0300] [Info] [AC debug] Speed: 183, speed x, y: 183, vel z: -0.048951, pos diff z: -0.073406, old speed: 184
+[2025-07-20T20:41:28+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.995541, vel z: -0.228534
+[2025-07-20T20:41:28+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.996466, vel z: -0.227189
+[2025-07-20T20:41:28+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.968453, vel z: -0.259354
+[2025-07-20T20:41:28+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.944387, vel z: -0.287590
+[2025-07-20T20:41:28+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.913308, vel z: -0.324828
+[2025-07-20T20:41:45+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T20:41:45+0300] [Info] [debug]  Stack pointer (STK) is 0x20027D8, heap pointer (HEA) is 0x200755C
+[2025-07-20T20:41:45+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:41:45+0300] [Info] [debug] #0 00000000 in public get_skin_market () in <unknown>
+[2025-07-20T20:43:33+0300] [Info]  
+[2025-07-20T20:43:33+0300] [Info] --------------------------------------
+[2025-07-20T20:43:33+0300] [Info]  Statistics anticheat AC
+[2025-07-20T20:43:33+0300] [Info]  Detected and prevented:
+[2025-07-20T20:43:33+0300] [Info]   68 cheating attempts
+[2025-07-20T20:43:33+0300] [Info]   0 hacking attempts
+[2025-07-20T20:43:33+0300] [Info]   0 crashing attempts
+[2025-07-20T20:43:33+0300] [Info]   0 flooding attempts
+[2025-07-20T20:43:33+0300] [Info]   0 attacks
+[2025-07-20T20:43:33+0300] [Info]  Total detected and punished 68 cheaters
+[2025-07-20T20:43:33+0300] [Info] --------------------------------------
+
+[2025-07-20T20:43:33+0300] [Info] [profiler] Stopped profiling gamemodes/main
+[2025-07-20T20:43:33+0300] [Info] [profiler] Dumping profiling statistics for gamemodes/main
+[2025-07-20T20:43:33+0300] [Info] [profiler] Total functions logged: 73 (native: 0, public: 73, other: 0)
+[2025-07-20T20:43:33+0300] [Info] [profiler] Total function calls logged: 2304
+[2025-07-20T20:43:33+0300] [Info] [profiler] Writing profile to gamemodes/main-profile.html
+[2025-07-20T20:43:45+0300] [Info]  
+[2025-07-20T20:43:45+0300] [Info]  
+[2025-07-20T20:43:45+0300] [Info]          ==============================================================
+[2025-07-20T20:43:45+0300] [Info]          |                                                            |
+[2025-07-20T20:43:45+0300] [Info]          |                                                            |
+[2025-07-20T20:43:45+0300] [Info]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[2025-07-20T20:43:45+0300] [Info]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[2025-07-20T20:43:45+0300] [Info]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[2025-07-20T20:43:45+0300] [Info]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[2025-07-20T20:43:45+0300] [Info]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:43:46+0300] [Info]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[2025-07-20T20:43:46+0300] [Info]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[2025-07-20T20:43:46+0300] [Info]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[2025-07-20T20:43:46+0300] [Info]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[2025-07-20T20:43:46+0300] [Info]          |                                                            |
+[2025-07-20T20:43:46+0300] [Info]          |                                                            |
+[2025-07-20T20:43:46+0300] [Info]          |                      (c) 2021 MPL v1.1                     |
+[2025-07-20T20:43:46+0300] [Info]          |            Alex "Y_Less" Cole and contributors.            |
+[2025-07-20T20:43:46+0300] [Info]          |                                                            |
+[2025-07-20T20:43:46+0300] [Info]          |                                                            |
+[2025-07-20T20:43:46+0300] [Info]          ==============================================================
+[2025-07-20T20:43:46+0300] [Info]  
+[2025-07-20T20:43:46+0300] [Info]  
+[2025-07-20T20:43:46+0300] [Info]  ========================================== 
+[2025-07-20T20:43:46+0300] [Info]  |                                        | 
+[2025-07-20T20:43:46+0300] [Info]  |  Missing YSI scriptfiles directories:  | 
+[2025-07-20T20:43:46+0300] [Info]  |                                        | 
+[2025-07-20T20:43:46+0300] [Info]  |      /scriptfiles/YSI/fixes/           | 
+[2025-07-20T20:43:46+0300] [Info]  |      /scriptfiles/YSI/temp/            | 
+[2025-07-20T20:43:46+0300] [Info]  |                                        | 
+[2025-07-20T20:43:46+0300] [Info]  ========================================== 
+[2025-07-20T20:43:46+0300] [Info]  |                                        | 
+[2025-07-20T20:43:46+0300] [Info]  |   Generating code, this may take a     | 
+[2025-07-20T20:43:46+0300] [Info]  |  little bit of time.  Note that this   | 
+[2025-07-20T20:43:46+0300] [Info]  |  code generation works best with the   | 
+[2025-07-20T20:43:46+0300] [Info]  |     JIT plugin, which you are not      | 
+[2025-07-20T20:43:46+0300] [Info]  |     currently using.  Get it here:     | 
+[2025-07-20T20:43:46+0300] [Info]  |                                        | 
+[2025-07-20T20:43:46+0300] [Info]  |       https://git.io/jit-plugin        | 
+[2025-07-20T20:43:46+0300] [Info]  |                                        | 
+[2025-07-20T20:43:46+0300] [Info]  |             Please wait...             | 
+[2025-07-20T20:43:47+0300] [Info]  |                                        | 
+[2025-07-20T20:43:47+0300] [Info]  |             Done in 1266ms!            | 
+[2025-07-20T20:43:47+0300] [Info]  |                                        | 
+[2025-07-20T20:43:47+0300] [Info]  ========================================== 
+[2025-07-20T20:43:47+0300] [Info] *** YSI Info: Script ID: 1
+[2025-07-20T20:43:47+0300] [Info]  |                                        | 
+[2025-07-20T20:43:47+0300] [Info]  | Server:      open.mp 1.2.0.2670 (W)    | 
+[2025-07-20T20:43:47+0300] [Info]  | Started:     20 Jul 2025 - 20:43:45    | 
+[2025-07-20T20:43:47+0300] [Info]  |                                        | 
+[2025-07-20T20:43:47+0300] [Info]  | Compiler:    3.10.11 (Windows)         | 
+[2025-07-20T20:43:47+0300] [Info]  | Includes:    open.mp v037030           | 
+[2025-07-20T20:43:47+0300] [Info]  | Codepage:    <none>                    | 
+[2025-07-20T20:43:47+0300] [Info]  | Built:       20 Jul 2025 - 20:43:16    | 
+[2025-07-20T20:43:47+0300] [Info]  |                                        | 
+[2025-07-20T20:43:47+0300] [Info]  | YSI:         v05.10.0006               | 
+[2025-07-20T20:43:47+0300] [Info]  | Master:      1                         | 
+[2025-07-20T20:43:47+0300] [Info]  |                                        | 
+[2025-07-20T20:43:47+0300] [Info]  | JIT:         <none>                    | 
+[2025-07-20T20:43:47+0300] [Info]  | Crashdetect: <found>                   | 
+[2025-07-20T20:43:47+0300] [Info]  |                                        | 
+[2025-07-20T20:43:47+0300] [Info]  ========================================== 
+[2025-07-20T20:43:47+0300] [Info]  
+[2025-07-20T20:43:47+0300] [Info]  
+[2025-07-20T20:43:47+0300] [Info] Tried to reload Map.
+[2025-07-20T20:43:47+0300] [Info] [MYSQL] Conexiunea cu baza de date a fost stabilita.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1582.00 and -1598.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1284.00 and -1296.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1027.00 and -1075.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1435.00 and -1443.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1361.00 and -1377.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1238.00 and -1250.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1670.00 and -1718.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1268.00 and -1276.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1927.00 and -1943.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1952.00 and -1964.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1850.00 and -1898.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Warning] Gangzone Y co-ordinates -1924.00 and -1932.00 out of order, inverting.
+[2025-07-20T20:43:47+0300] [Info] [script] 30 turfs loaded
+[2025-07-20T20:43:47+0300] [Info] [profiler] Attached profiler to gamemodes/main
+[2025-07-20T20:43:47+0300] [Info] [profiler] Started profiling gamemodes/main
+[2025-07-20T20:43:47+0300] [Info] [script] 30 society loaded 
+[2025-07-20T20:43:47+0300] [Info] [script] 4 shop vehicle accessories
+[2025-07-20T20:43:47+0300] [Info] [script] 4 rent cars loaded 
+[2025-07-20T20:43:47+0300] [Info] [script] 100 accesory loaded
+[2025-07-20T20:43:48+0300] [Info] [script] skins loaded 129
+[2025-07-20T20:43:48+0300] [Info] [script] Au fost incarcate 71 cuvinte interzise din tabel.
+[2025-07-20T20:43:48+0300] [Info] [script] 25 houses loaded.
+[2025-07-20T20:43:48+0300] [Info] [script] Businesses loaded: 30
+[2025-07-20T20:43:48+0300] [Info] [script] Total clanturf-uri incarcate: 13.
+[2025-07-20T20:43:48+0300] [Info] [script] Total clan-uri incarcate: 0.
+[2025-07-20T20:43:48+0300] [Info] [script] 50 billboard loaded 
+[2025-07-20T20:43:48+0300] [Info] [script] eat stand loaded 2
+[2025-07-20T20:43:48+0300] [Info] [script] Rute loaded: 13
+[2025-07-20T20:43:48+0300] [Info] [script] Shop item loaded: 37
+[2025-07-20T20:43:48+0300] [Info] [script] Custom interior loaded: 35
+[2025-07-20T20:43:48+0300] [Info] [script] Shop furniture loaded: 81
+[2025-07-20T20:43:48+0300] [Info] [script] Shop decoration loaded: 43
+[2025-07-20T20:43:48+0300] [Info] [script] 22 price server loaded
+[2025-07-20T20:43:48+0300] [Info] [script] 29 report server loaded
+[2025-07-20T20:43:48+0300] [Info] [script] 25 system server loaded
+[2025-07-20T20:43:48+0300] [Info] [script] 9 faction get vehicles.
+[2025-07-20T20:43:48+0300] [Info] [script] House furniture loaded: 0
+[2025-07-20T20:43:48+0300] [Info] [script] House decoration loaded: 0
+[2025-07-20T20:43:52+0300] [Info] player tutorial 2
+[2025-07-20T20:44:19+0300] [Info] [AC debug] Speed: 106, last speed: 0, veh model: 411, veh: 24
+[2025-07-20T20:44:21+0300] [Info] [AC debug] Speed: 140, last speed: 0, veh model: 411, veh: 24
+[2025-07-20T20:44:44+0300] [Info] OnRuntimeError - 4
+[2025-07-20T20:44:44+0300] [Info] [debug] Run time error 4: "Array index out of bounds"
+[2025-07-20T20:44:44+0300] [Info] [debug]  Attempted to read/write array element at index 8 in array of size 5
+[2025-07-20T20:44:44+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:44:44+0300] [Info] [debug] #0 001262b8 in public get_skin_market (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/sys_market.inc:1295
+[2025-07-20T20:46:49+0300] [Info]  
+[2025-07-20T20:46:49+0300] [Info] --------------------------------------
+[2025-07-20T20:46:49+0300] [Info]  Statistics anticheat AC
+[2025-07-20T20:46:49+0300] [Info]  Detected and prevented:
+[2025-07-20T20:46:49+0300] [Info]   0 cheating attempts
+[2025-07-20T20:46:49+0300] [Info]   0 hacking attempts
+[2025-07-20T20:46:49+0300] [Info]   0 crashing attempts
+[2025-07-20T20:46:49+0300] [Info]   0 flooding attempts
+[2025-07-20T20:46:49+0300] [Info]   0 attacks
+[2025-07-20T20:46:49+0300] [Info]  Total detected and punished 0 cheaters
+[2025-07-20T20:46:49+0300] [Info] --------------------------------------
+
+[2025-07-20T20:46:49+0300] [Info] [profiler] Stopped profiling gamemodes/main
+[2025-07-20T20:46:49+0300] [Info] [profiler] Dumping profiling statistics for gamemodes/main
+[2025-07-20T20:46:49+0300] [Info] [profiler] Total functions logged: 77 (native: 0, public: 77, other: 0)
+[2025-07-20T20:46:49+0300] [Info] [profiler] Total function calls logged: 2743
+[2025-07-20T20:46:49+0300] [Info] [profiler] Writing profile to gamemodes/main-profile.html
+[2025-07-20T20:47:03+0300] [Info]  
+[2025-07-20T20:47:03+0300] [Info]  
+[2025-07-20T20:47:03+0300] [Info]          ==============================================================
+[2025-07-20T20:47:07+0300] [Info]          |                                                            |
+[2025-07-20T20:47:07+0300] [Info]          |                                                            |
+[2025-07-20T20:47:07+0300] [Info]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[2025-07-20T20:47:07+0300] [Info]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[2025-07-20T20:47:07+0300] [Info]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[2025-07-20T20:47:07+0300] [Info]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[2025-07-20T20:47:07+0300] [Info]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:47:07+0300] [Info]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[2025-07-20T20:47:07+0300] [Info]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[2025-07-20T20:47:07+0300] [Info]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[2025-07-20T20:47:07+0300] [Info]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[2025-07-20T20:47:07+0300] [Info]          |                                                            |
+[2025-07-20T20:47:07+0300] [Info]          |                                                            |
+[2025-07-20T20:47:07+0300] [Info]          |                      (c) 2021 MPL v1.1                     |
+[2025-07-20T20:47:07+0300] [Info]          |            Alex "Y_Less" Cole and contributors.            |
+[2025-07-20T20:47:07+0300] [Info]          |                                                            |
+[2025-07-20T20:47:07+0300] [Info]          |                                                            |
+[2025-07-20T20:47:07+0300] [Info]          ==============================================================
+[2025-07-20T20:47:07+0300] [Info]  
+[2025-07-20T20:47:08+0300] [Info]  
+[2025-07-20T20:47:08+0300] [Info]  ========================================== 
+[2025-07-20T20:47:08+0300] [Info]  |                                        | 
+[2025-07-20T20:47:08+0300] [Info]  |  Missing YSI scriptfiles directories:  | 
+[2025-07-20T20:47:08+0300] [Info]  |                                        | 
+[2025-07-20T20:47:08+0300] [Info]  |      /scriptfiles/YSI/fixes/           | 
+[2025-07-20T20:47:08+0300] [Info]  |      /scriptfiles/YSI/temp/            | 
+[2025-07-20T20:47:08+0300] [Info]  |                                        | 
+[2025-07-20T20:47:08+0300] [Info]  ========================================== 
+[2025-07-20T20:47:08+0300] [Info]  |                                        | 
+[2025-07-20T20:47:08+0300] [Info]  |   Generating code, this may take a     | 
+[2025-07-20T20:47:08+0300] [Info]  |  little bit of time.  Note that this   | 
+[2025-07-20T20:47:08+0300] [Info]  |  code generation works best with the   | 
+[2025-07-20T20:47:08+0300] [Info]  |     JIT plugin, which you are not      | 
+[2025-07-20T20:47:08+0300] [Info]  |     currently using.  Get it here:     | 
+[2025-07-20T20:47:08+0300] [Info]  |                                        | 
+[2025-07-20T20:47:08+0300] [Info]  |       https://git.io/jit-plugin        | 
+[2025-07-20T20:47:08+0300] [Info]  |                                        | 
+[2025-07-20T20:47:08+0300] [Info]  |             Please wait...             | 
+[2025-07-20T20:47:10+0300] [Info]  |                                        | 
+[2025-07-20T20:47:10+0300] [Info]  |             Done in 2052ms!            | 
+[2025-07-20T20:47:10+0300] [Info]  |                                        | 
+[2025-07-20T20:47:10+0300] [Info]  ========================================== 
+[2025-07-20T20:47:10+0300] [Info] *** YSI Info: Script ID: 1
+[2025-07-20T20:47:10+0300] [Info]  |                                        | 
+[2025-07-20T20:47:10+0300] [Info]  | Server:      open.mp 1.2.0.2670 (W)    | 
+[2025-07-20T20:47:10+0300] [Info]  | Started:     20 Jul 2025 - 20:47:03    | 
+[2025-07-20T20:47:10+0300] [Info]  |                                        | 
+[2025-07-20T20:47:10+0300] [Info]  | Compiler:    3.10.11 (Windows)         | 
+[2025-07-20T20:47:10+0300] [Info]  | Includes:    open.mp v037030           | 
+[2025-07-20T20:47:10+0300] [Info]  | Codepage:    <none>                    | 
+[2025-07-20T20:47:10+0300] [Info]  | Built:       20 Jul 2025 - 20:46:32    | 
+[2025-07-20T20:47:10+0300] [Info]  |                                        | 
+[2025-07-20T20:47:10+0300] [Info]  | YSI:         v05.10.0006               | 
+[2025-07-20T20:47:10+0300] [Info]  | Master:      1                         | 
+[2025-07-20T20:47:10+0300] [Info]  |                                        | 
+[2025-07-20T20:47:10+0300] [Info]  | JIT:         <none>                    | 
+[2025-07-20T20:47:10+0300] [Info]  | Crashdetect: <found>                   | 
+[2025-07-20T20:47:10+0300] [Info]  |                                        | 
+[2025-07-20T20:47:10+0300] [Info]  ========================================== 
+[2025-07-20T20:47:10+0300] [Info]  
+[2025-07-20T20:47:10+0300] [Info]  
+[2025-07-20T20:47:10+0300] [Info] Tried to reload Map.
+[2025-07-20T20:47:10+0300] [Info] [MYSQL] Conexiunea cu baza de date a fost stabilita.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1582.00 and -1598.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1284.00 and -1296.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1027.00 and -1075.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1435.00 and -1443.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1361.00 and -1377.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1238.00 and -1250.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1670.00 and -1718.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1268.00 and -1276.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1927.00 and -1943.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1952.00 and -1964.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1850.00 and -1898.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Warning] Gangzone Y co-ordinates -1924.00 and -1932.00 out of order, inverting.
+[2025-07-20T20:47:10+0300] [Info] [script] 30 turfs loaded
+[2025-07-20T20:47:10+0300] [Info] [profiler] Attached profiler to gamemodes/main
+[2025-07-20T20:47:10+0300] [Info] [profiler] Started profiling gamemodes/main
+[2025-07-20T20:47:10+0300] [Info] [script] 30 society loaded 
+[2025-07-20T20:47:10+0300] [Info] [script] 4 shop vehicle accessories
+[2025-07-20T20:47:10+0300] [Info] [script] 4 rent cars loaded 
+[2025-07-20T20:47:10+0300] [Info] [script] 100 accesory loaded
+[2025-07-20T20:47:10+0300] [Info] [script] skins loaded 129
+[2025-07-20T20:47:10+0300] [Info] [script] Au fost incarcate 71 cuvinte interzise din tabel.
+[2025-07-20T20:47:10+0300] [Info] [script] 25 houses loaded.
+[2025-07-20T20:47:10+0300] [Info] [script] Businesses loaded: 30
+[2025-07-20T20:47:10+0300] [Info] [script] Total clanturf-uri incarcate: 13.
+[2025-07-20T20:47:10+0300] [Info] [script] Total clan-uri incarcate: 0.
+[2025-07-20T20:47:10+0300] [Info] [script] 50 billboard loaded 
+[2025-07-20T20:47:10+0300] [Info] [script] eat stand loaded 2
+[2025-07-20T20:47:10+0300] [Info] [script] Rute loaded: 13
+[2025-07-20T20:47:10+0300] [Info] [script] Shop item loaded: 37
+[2025-07-20T20:47:10+0300] [Info] [script] Custom interior loaded: 35
+[2025-07-20T20:47:10+0300] [Info] [script] Shop furniture loaded: 81
+[2025-07-20T20:47:10+0300] [Info] [script] Shop decoration loaded: 43
+[2025-07-20T20:47:10+0300] [Info] [script] 22 price server loaded
+[2025-07-20T20:47:10+0300] [Info] [script] 29 report server loaded
+[2025-07-20T20:47:10+0300] [Info] [script] 25 system server loaded
+[2025-07-20T20:47:11+0300] [Info] [script] 9 faction get vehicles.
+[2025-07-20T20:47:11+0300] [Info] [script] House furniture loaded: 0
+[2025-07-20T20:47:11+0300] [Info] [script] House decoration loaded: 0
+[2025-07-20T20:47:18+0300] [Info] player tutorial 2
+[2025-07-20T20:47:47+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T20:47:47+0300] [Info] [debug]  Stack pointer (STK) is 0x206B5B0, heap pointer (HEA) is 0x206B8BC
+[2025-07-20T20:47:47+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:47:47+0300] [Info] [debug] #0 004bc7c4 in OnDialogResponse (playerid=0, dialogid=89, response=1, listitem=-1, inputtext[]=@0206b678 "") at main.pwn:12970
+[2025-07-20T20:47:47+0300] [Info] [debug] #1 0003512c in public OnDialogResponse (0, 89, 1, -1, 33994360) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:47:47+0300] [Error] Stack/heap collision (insufficient stack size)
+[2025-07-20T20:47:53+0300] [Warning] Insufficient specifiers given: "market - vehicles (sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:47:56+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:47:57+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:47:57+0300] [Warning] Insufficient specifiers given: "market - pets(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:47:58+0300] [Warning] Insufficient specifiers given: "market - accs(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:47:58+0300] [Warning] Insufficient specifiers given: "market - business(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:47:59+0300] [Warning] Insufficient specifiers given: "market - houses(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:47:59+0300] [Warning] Insufficient specifiers given: "market - vehicles(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:48:39+0300] [Info] [part] ionut1337 has left the server (0:1)
+[2025-07-20T20:49:08+0300] [Info] [connection] incoming connection: 127.0.0.1:64438 id: 0
+[2025-07-20T20:49:08+0300] [Info] [join] ionut1337 has joined the server (0:127.0.0.1)
+[2025-07-20T20:49:08+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:08+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:08+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:09+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:09+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:09+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:09+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:09+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:09+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:09+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:09+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:09+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:09+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:09+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:09+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:09+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:09+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:09+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:09+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:10+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:10+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:10+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:10+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:10+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:10+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:10+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:10+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:10+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:10+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:10+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:11+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:11+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:11+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:11+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:11+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:11+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:11+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:11+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:11+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:11+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:11+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:11+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:12+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:12+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:12+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:12+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:12+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:12+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:12+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:12+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:12+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:12+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:12+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:12+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:13+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:13+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:13+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:13+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:13+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:13+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:13+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:13+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:13+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:13+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:14+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:14+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:14+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:14+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:14+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:14+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:14+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:14+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:14+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:14+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:14+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:14+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:15+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:15+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:15+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:15+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:15+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:15+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:15+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:15+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:15+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:15+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:16+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:16+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:16+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:16+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:16+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:16+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:16+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:16+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:16+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:16+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:17+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:17+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:17+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:17+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:17+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:17+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:17+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:17+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:17+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:17+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:17+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:18+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:18+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:18+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:18+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:18+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:18+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:18+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:18+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:18+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:18+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:19+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:19+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:19+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:19+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:19+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:19+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:19+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:19+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:19+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:19+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:20+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:20+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:20+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:20+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:20+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:20+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:20+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:20+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:20+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:20+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:20+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:20+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:20+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:21+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:21+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:21+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:21+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:21+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:49:21+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:49:21+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:49:21+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b678 "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T20:49:21+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:49:21+0300] [Info] [debug] #3 00174024 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T20:49:21+0300] [Info] [debug] #4 0048b800 in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T20:49:21+0300] [Info] [debug] #5 0040fd5c in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T20:49:21+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:49:21+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T20:49:21+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:49:22+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T20:49:22+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T20:49:22+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T20:49:22+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T20:49:22+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T20:49:24+0300] [Info] player tutorial 2
+[2025-07-20T20:49:34+0300] [Warning] Insufficient specifiers given: "market - vehicles (sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:49:36+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:49:41+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:49:42+0300] [Warning] Insufficient specifiers given: "market - vehicles(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:49:43+0300] [Warning] Insufficient specifiers given: "market - vehicles(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:49:43+0300] [Warning] Insufficient specifiers given: "market - vehicles(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:49:43+0300] [Warning] Insufficient specifiers given: "market - vehicles(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:49:43+0300] [Warning] Insufficient specifiers given: "market - vehicles(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:50:04+0300] [Warning] Insufficient specifiers given: "market - houses(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:50:04+0300] [Warning] Insufficient specifiers given: "market - houses(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:50:05+0300] [Warning] Insufficient specifiers given: "market - houses(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:50:05+0300] [Warning] Insufficient specifiers given: "market - houses(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:50:05+0300] [Warning] Insufficient specifiers given: "market - houses(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:51:14+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:51:14+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:51:34+0300] [Info] OnRuntimeError - 4
+[2025-07-20T20:51:34+0300] [Info] [debug]
+[2025-07-20T20:51:34+0300] [Info] [debug] Parameter count corrections:
+[2025-07-20T20:51:34+0300] [Info] [debug]
+[2025-07-20T20:51:34+0300] [Info] [debug] The 1st mangled arguments (e.g. `<1073741823 arguments>`) below should read `<5 arguments>`
+[2025-07-20T20:51:34+0300] [Info] [debug] Parameter count loop detected.
+[2025-07-20T20:51:34+0300] [Info] [debug]
+[2025-07-20T20:51:34+0300] [Info] [debug] Run time error 4: "Array index out of bounds"
+[2025-07-20T20:51:35+0300] [Info] [debug]  Attempted to read/write array element at index 8 in array of size 5
+[2025-07-20T20:51:35+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:51:35+0300] [Info] [debug] #0 004baa18 in OnDialogResponse (playerid=0, dialogid=86, response=1, listitem=1, inputtext[]=@0206b678 "Skin 271") at main.pwn:12906
+[2025-07-20T20:51:35+0300] [Info] [debug] #1 0003512c in public OnDialogResponse (0, 86, 1, 1, 33994360) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:51:35+0300] [Error] Array index out of bounds
+[2025-07-20T20:52:49+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T20:52:49+0300] [Info] [debug]  Stack pointer (STK) is 0x206B5B0, heap pointer (HEA) is 0x206B8BC
+[2025-07-20T20:52:49+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:52:49+0300] [Info] [debug] #0 004bc7c4 in OnDialogResponse (playerid=0, dialogid=89, response=1, listitem=-1, inputtext[]=@0206b678 "") at main.pwn:12970
+[2025-07-20T20:52:49+0300] [Info] [debug] #1 0003512c in public OnDialogResponse (0, 89, 1, -1, 33994360) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T20:52:49+0300] [Error] Stack/heap collision (insufficient stack size)
+[2025-07-20T20:52:56+0300] [Warning] Insufficient specifiers given: "market - vehicles (sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:52:57+0300] [Warning] Insufficient specifiers given: "market - business(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:52:58+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:52:58+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:52:58+0300] [Warning] Insufficient specifiers given: "market - skins(sortare implicita)" does not format 1 parameters.
+[2025-07-20T20:53:03+0300] [Info] [part] ionut1337 has left the server (0:1)
+[2025-07-20T20:53:06+0300] [Info]  
+[2025-07-20T20:53:06+0300] [Info] --------------------------------------
+[2025-07-20T20:53:06+0300] [Info]  Statistics anticheat AC
+[2025-07-20T20:53:06+0300] [Info]  Detected and prevented:
+[2025-07-20T20:53:06+0300] [Info]   0 cheating attempts
+[2025-07-20T20:53:06+0300] [Info]   0 hacking attempts
+[2025-07-20T20:53:06+0300] [Info]   0 crashing attempts
+[2025-07-20T20:53:06+0300] [Info]   0 flooding attempts
+[2025-07-20T20:53:06+0300] [Info]   0 attacks
+[2025-07-20T20:53:06+0300] [Info]  Total detected and punished 0 cheaters
+[2025-07-20T20:53:06+0300] [Info] --------------------------------------
+
+[2025-07-20T20:53:06+0300] [Info] [profiler] Stopped profiling gamemodes/main
+[2025-07-20T20:53:06+0300] [Info] [profiler] Dumping profiling statistics for gamemodes/main
+[2025-07-20T20:53:06+0300] [Info] [profiler] Total functions logged: 85 (native: 0, public: 85, other: 0)
+[2025-07-20T20:53:06+0300] [Info] [profiler] Total function calls logged: 4912
+[2025-07-20T20:53:06+0300] [Info] [profiler] Writing profile to gamemodes/main-profile.html
+[2025-07-20T20:53:06+0300] [Info]   CTime Plugin v0.1.0.1 by RyDeR` unloaded
+[2025-07-20T20:53:06+0300] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2025-07-20T20:53:06+0300] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.2.0.2670) from commit 41ebf182bf73dc9cb11841bfe6b0179ba31f9dd5
+Loading component Actors.dll
+	Successfully loaded component Actors (1.2.0.2670) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.2.0.2670) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.2.0.2670) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.2.0.2670) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.2.0.2670) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.2.0.2670) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.2.0.2670) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.2.0.2670) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.2.0.2670) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.2.0.2670) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.2.0.2670) with UID 621e219eb97ee0b2
+Loading component Objects.dll
+	Successfully loaded component Objects (1.2.0.2670) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.2.0.2670) with UID 78906cd9f19c36a6
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.2.0.2670) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.2.0.2670) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.2.0.2670) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.2.0.2670) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.2.0.2670) with UID 2ad8124c5ea257a3
+Loading component Unicode.dll
+	Successfully loaded component Unicode (1.2.0.2670) with UID 8ffb446f8353922b
+Loading component Variables.dll
+	Successfully loaded component Variables (1.2.0.2670) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.2.0.2670) with UID 3f1f62ee9e22ab19
+Loaded 22 component(s) from C:\Users\eloquence\Desktop\inception\components
+Parsing unknown legacy option long_call_time
+[2025-07-20T20:54:24+0300] [Info] 
+[2025-07-20T20:54:24+0300] [Info]  ===============================
+[2025-07-20T20:54:24+0300] [Info] 
+[2025-07-20T20:54:24+0300] [Info]      sscanf component loaded.   
+[2025-07-20T20:54:24+0300] [Info] 
+[2025-07-20T20:54:24+0300] [Info]          Version: 2.13.8
+[2025-07-20T20:54:24+0300] [Info] 
+[2025-07-20T20:54:24+0300] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2025-07-20T20:54:24+0300] [Info] 
+[2025-07-20T20:54:24+0300] [Info]  ===============================
+[2025-07-20T20:54:24+0300] [Info] 
+[2025-07-20T20:54:24+0300] [Info] Loading plugin: mysql
+[2025-07-20T20:54:24+0300] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2025-07-20T20:54:24+0300] [Info] Loading plugin: crashdetect
+[2025-07-20T20:54:24+0300] [Info]   CrashDetect plugin 4.21
+[2025-07-20T20:54:24+0300] [Info] Loading plugin: streamer
+[2025-07-20T20:54:24+0300] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2025-07-20T20:54:24+0300] [Info] Loading plugin: profiler
+[2025-07-20T20:54:24+0300] [Info]   Profiler plugin 2.15.3
+[2025-07-20T20:54:24+0300] [Info] Loading plugin: mapandreas
+[2025-07-20T20:54:24+0300] [Info] Loading plugin: ColAndreas
+[2025-07-20T20:54:24+0300] [Info] *********************
+[2025-07-20T20:54:24+0300] [Info] ** Created By:     **
+[2025-07-20T20:54:24+0300] [Info] ** [uL]Chris42O    **
+[2025-07-20T20:54:24+0300] [Info] ** [uL]Slice       **
+[2025-07-20T20:54:24+0300] [Info] ** [uL]Pottus      **
+[2025-07-20T20:54:24+0300] [Info] *********************
+[2025-07-20T20:54:30+0300] [Info] Loaded collision data.
+[2025-07-20T20:54:30+0300] [Info] *********************
+[2025-07-20T20:54:30+0300] [Info]   ColAndreas Loaded
+[2025-07-20T20:54:30+0300] [Info]    v1.4.0
+[2025-07-20T20:54:30+0300] [Info] *********************
+[2025-07-20T20:54:30+0300] [Info] Loading plugin: CTime
+[2025-07-20T20:54:30+0300] [Info]   CTime Plugin v0.1.0.1 by RyDeR` loaded
+[2025-07-20T20:54:31+0300] [Info]  
+[2025-07-20T20:54:31+0300] [Info]  
+[2025-07-20T20:54:31+0300] [Info]          ==============================================================
+[2025-07-20T20:54:31+0300] [Info]          |                                                            |
+[2025-07-20T20:54:31+0300] [Info]          |                                                            |
+[2025-07-20T20:54:31+0300] [Info]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[2025-07-20T20:54:31+0300] [Info]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[2025-07-20T20:54:31+0300] [Info]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[2025-07-20T20:54:31+0300] [Info]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[2025-07-20T20:54:31+0300] [Info]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T20:54:31+0300] [Info]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[2025-07-20T20:54:31+0300] [Info]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[2025-07-20T20:54:31+0300] [Info]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[2025-07-20T20:54:31+0300] [Info]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[2025-07-20T20:54:31+0300] [Info]          |                                                            |
+[2025-07-20T20:54:31+0300] [Info]          |                                                            |
+[2025-07-20T20:54:31+0300] [Info]          |                      (c) 2021 MPL v1.1                     |
+[2025-07-20T20:54:31+0300] [Info]          |            Alex "Y_Less" Cole and contributors.            |
+[2025-07-20T20:54:31+0300] [Info]          |                                                            |
+[2025-07-20T20:54:31+0300] [Info]          |                                                            |
+[2025-07-20T20:54:31+0300] [Info]          ==============================================================
+[2025-07-20T20:54:31+0300] [Info]  
+[2025-07-20T20:54:31+0300] [Info]  
+[2025-07-20T20:54:31+0300] [Info]  ========================================== 
+[2025-07-20T20:54:31+0300] [Info]  |                                        | 
+[2025-07-20T20:54:31+0300] [Info]  |  Missing YSI scriptfiles directories:  | 
+[2025-07-20T20:54:31+0300] [Info]  |                                        | 
+[2025-07-20T20:54:31+0300] [Info]  |      /scriptfiles/YSI/fixes/           | 
+[2025-07-20T20:54:31+0300] [Info]  |      /scriptfiles/YSI/temp/            | 
+[2025-07-20T20:54:31+0300] [Info]  |                                        | 
+[2025-07-20T20:54:31+0300] [Info]  ========================================== 
+[2025-07-20T20:54:31+0300] [Info]  |                                        | 
+[2025-07-20T20:54:31+0300] [Info]  |   Generating code, this may take a     | 
+[2025-07-20T20:54:31+0300] [Info]  |  little bit of time.  Note that this   | 
+[2025-07-20T20:54:31+0300] [Info]  |  code generation works best with the   | 
+[2025-07-20T20:54:31+0300] [Info]  |     JIT plugin, which you are not      | 
+[2025-07-20T20:54:31+0300] [Info]  |     currently using.  Get it here:     | 
+[2025-07-20T20:54:31+0300] [Info]  |                                        | 
+[2025-07-20T20:54:31+0300] [Info]  |       https://git.io/jit-plugin        | 
+[2025-07-20T20:54:31+0300] [Info]  |                                        | 
+[2025-07-20T20:54:31+0300] [Info]  |             Please wait...             | 
+[2025-07-20T20:54:32+0300] [Info]  |                                        | 
+[2025-07-20T20:54:32+0300] [Info]  |             Done in 1157ms!            | 
+[2025-07-20T20:54:32+0300] [Info]  |                                        | 
+[2025-07-20T20:54:32+0300] [Info]  ========================================== 
+[2025-07-20T20:54:32+0300] [Info] *** YSI Info: Script ID: 1
+[2025-07-20T20:54:32+0300] [Info]  |                                        | 
+[2025-07-20T20:54:32+0300] [Info]  | Server:      open.mp 1.2.0.2670 (W)    | 
+[2025-07-20T20:54:32+0300] [Info]  | Started:     20 Jul 2025 - 20:54:31    | 
+[2025-07-20T20:54:32+0300] [Info]  |                                        | 
+[2025-07-20T20:54:32+0300] [Info]  | Compiler:    3.10.11 (Windows)         | 
+[2025-07-20T20:54:32+0300] [Info]  | Includes:    open.mp v037030           | 
+[2025-07-20T20:54:32+0300] [Info]  | Codepage:    <none>                    | 
+[2025-07-20T20:54:32+0300] [Info]  | Built:       20 Jul 2025 - 20:53:35    | 
+[2025-07-20T20:54:32+0300] [Info]  |                                        | 
+[2025-07-20T20:54:32+0300] [Info]  | YSI:         v05.10.0006               | 
+[2025-07-20T20:54:32+0300] [Info]  | Master:      1                         | 
+[2025-07-20T20:54:32+0300] [Info]  |                                        | 
+[2025-07-20T20:54:32+0300] [Info]  | JIT:         <none>                    | 
+[2025-07-20T20:54:32+0300] [Info]  | Crashdetect: <found>                   | 
+[2025-07-20T20:54:32+0300] [Info]  |                                        | 
+[2025-07-20T20:54:32+0300] [Info]  ========================================== 
+[2025-07-20T20:54:32+0300] [Info]  
+[2025-07-20T20:54:32+0300] [Info]  
+[2025-07-20T20:54:32+0300] [Info] Loading Map.
+[2025-07-20T20:54:33+0300] [Info] Loaded Map.                             
+[2025-07-20T20:54:33+0300] [Info] [MYSQL] Conexiunea cu baza de date a fost stabilita.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1582.00 and -1598.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1284.00 and -1296.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1027.00 and -1075.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1435.00 and -1443.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1361.00 and -1377.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1238.00 and -1250.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1670.00 and -1718.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1268.00 and -1276.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1927.00 and -1943.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1952.00 and -1964.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1850.00 and -1898.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Warning] Gangzone Y co-ordinates -1924.00 and -1932.00 out of order, inverting.
+[2025-07-20T20:54:33+0300] [Info] [script] 30 turfs loaded
+[2025-07-20T20:54:33+0300] [Info] [profiler] Attached profiler to gamemodes/main
+[2025-07-20T20:54:33+0300] [Info] [profiler] Started profiling gamemodes/main
+[2025-07-20T20:54:33+0300] [Info] Legacy Network started on port 7777
+[2025-07-20T20:54:33+0300] [Info] [script] 30 society loaded 
+[2025-07-20T20:54:33+0300] [Info] [script] 4 shop vehicle accessories
+[2025-07-20T20:54:33+0300] [Info] [script] 4 rent cars loaded 
+[2025-07-20T20:54:33+0300] [Info] [script] 100 accesory loaded
+[2025-07-20T20:54:33+0300] [Info] [script] skins loaded 129
+[2025-07-20T20:54:33+0300] [Info] [script] Au fost incarcate 71 cuvinte interzise din tabel.
+[2025-07-20T20:54:33+0300] [Info] [script] 25 houses loaded.
+[2025-07-20T20:54:33+0300] [Info] [script] Businesses loaded: 30
+[2025-07-20T20:54:33+0300] [Info] [script] Total clanturf-uri incarcate: 13.
+[2025-07-20T20:54:33+0300] [Info] [script] Total clan-uri incarcate: 0.
+[2025-07-20T20:54:33+0300] [Info] [script] 50 billboard loaded 
+[2025-07-20T20:54:33+0300] [Info] [script] eat stand loaded 2
+[2025-07-20T20:54:33+0300] [Info] [script] Rute loaded: 13
+[2025-07-20T20:54:33+0300] [Info] [script] Shop item loaded: 37
+[2025-07-20T20:54:33+0300] [Info] [script] Custom interior loaded: 35
+[2025-07-20T20:54:33+0300] [Info] [script] Shop furniture loaded: 81
+[2025-07-20T20:54:33+0300] [Info] [script] Shop decoration loaded: 43
+[2025-07-20T20:54:33+0300] [Info] [script] 22 price server loaded
+[2025-07-20T20:54:33+0300] [Info] [script] 29 report server loaded
+[2025-07-20T20:54:33+0300] [Info] [script] 25 system server loaded
+[2025-07-20T20:54:33+0300] [Info] [script] 9 faction get vehicles.
+[2025-07-20T20:54:33+0300] [Info] [script] House furniture loaded: 0
+[2025-07-20T20:54:33+0300] [Info] [script] House decoration loaded: 0
+[2025-07-20T20:54:43+0300] [Info] Couldn't announce legacy network to open.mp list.
+[2025-07-20T20:54:43+0300] [Info] 	[Server Error] Status: 406
+[2025-07-20T20:54:43+0300] [Info] 	[Server Error] Message: {"error":"failed to query server: socket read timed out"}
+[2025-07-20T20:54:43+0300] [Info] This won't affect the server's behaviour.
+[2025-07-20T20:55:09+0300] [Info] [connection] incoming connection: 127.0.0.1:60271 id: 0
+[2025-07-20T20:55:09+0300] [Info] [join] ionut1337 has joined the server (0:127.0.0.1)
+[2025-07-20T20:55:15+0300] [Info] player tutorial 2
+[2025-07-20T20:55:36+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.175828
+[2025-07-20T20:55:36+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.175327
+[2025-07-20T20:55:36+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.170122
+[2025-07-20T20:55:36+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.079859, vel z: 0.160826
+[2025-07-20T20:55:36+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.090367, vel z: 0.171585
+[2025-07-20T20:55:36+0300] [Info] [AC debug] Speed: 195, speed x, y: 193, vel z: 0.152252, pos diff z: 0.337556, old speed: 198
+[2025-07-20T20:55:38+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.091254, vel z: 0.173472
+[2025-07-20T20:55:38+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.054764, vel z: 0.125057
+[2025-07-20T20:55:38+0300] [Info] [AC debug] Speed: 184, speed x, y: 183, vel z: 0.079651, pos diff z: 0.333600, old speed: 189
+[2025-07-20T20:55:38+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.005195, vel z: 0.056356
+[2025-07-20T20:55:38+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.982488, vel z: 0.023517
+[2025-07-20T20:55:38+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.940922, vel z: -0.038210
+[2025-07-20T20:55:38+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.200000
+[2025-07-20T20:55:40+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.970549, vel z: 0.164260
+[2025-07-20T20:55:41+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.999118, vel z: 0.172904
+[2025-07-20T20:55:41+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.169306
+[2025-07-20T20:55:41+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.166864
+[2025-07-20T20:55:41+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.200000
+[2025-07-20T20:55:41+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.190151
+[2025-07-20T20:55:41+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.190970
+[2025-07-20T20:55:41+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.189742
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.069869, vel z: 0.176205
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.070538, vel z: 0.177110
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Speed: 198, speed x, y: 195, vel z: 0.200000, pos diff z: 0.193836, old speed: 193
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.068940, vel z: 0.174951
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.065693, vel z: 0.178482
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.058349, vel z: 0.168531
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Speed: 192, speed x, y: 190, vel z: 0.168531, pos diff z: 0.193811, old speed: 194
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.020738, vel z: 0.115565
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.073868, vel z: 0.200000
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Speed: 192, speed x, y: 190, vel z: 0.178500, pos diff z: 0.432003, old speed: 196
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.073868, vel z: 0.200000
+[2025-07-20T20:55:42+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.037204, vel z: 0.148897
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Speed: 196, speed x, y: 192, vel z: 0.200000, pos diff z: 0.298728, old speed: 185
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.059732, vel z: 0.181674
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.024396, vel z: 0.131713
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.998453, vel z: 0.093842
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.961138, vel z: 0.037513
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.935308, vel z: -0.002848
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Speed: 777, old speed: 168
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 3.962526, vel z: 0.209692
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 3.450603, vel z: 0.135262
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Speed: 745, old speed: 619
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 3.882700, vel z: 0.198526
+[2025-07-20T20:55:43+0300] [Info] [AC debug] Speed: 697, speed x, y: 696, vel z: 0.198526, pos diff z: 0.346294, old speed: 725
+[2025-07-20T20:55:44+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 3.540837, vel z: 0.148923
+[2025-07-20T20:55:44+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 3.188376, vel z: 0.093858
+[2025-07-20T20:55:44+0300] [Info] [AC debug] Speed: 552, speed x, y: 552, vel z: 0.075467, pos diff z: 0.155326, old speed: 572
+[2025-07-20T20:55:44+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 2.905665, vel z: 0.045845
+[2025-07-20T20:55:44+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 2.673242, vel z: 0.002961
+[2025-07-20T20:55:44+0300] [Info] [AC debug] Speed: 445, speed x, y: 445, vel z: -0.034979, pos diff z: -0.071514, old speed: 461
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 2.423589, vel z: -0.047500
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 2.254288, vel z: -0.085228
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 2.123885, vel z: -0.116574
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Speed: 381, speed x, y: 381, vel z: -0.116574, pos diff z: -0.148796, old speed: 387
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 2.011028, vel z: -0.145708
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.919212, vel z: -0.170911
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Speed: 336, speed x, y: 334, vel z: -0.186452, pos diff z: -0.474723, old speed: 345
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.799723, vel z: -0.205883
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.694938, vel z: -0.239483
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Speed: 298, speed x, y: 294, vel z: -0.258342, pos diff z: -0.447975, old speed: 302
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.618144, vel z: -0.266015
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.539818, vel z: -0.294782
+[2025-07-20T20:55:45+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.460964, vel z: -0.325858
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Speed: 268, speed x, y: 262, vel z: -0.325858, pos diff z: -0.630546, old speed: 272
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.387714, vel z: -0.356825
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.325053, vel z: -0.385095
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Speed: 245, speed x, y: 235, vel z: -0.392690, pos diff z: -0.605762, old speed: 247
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.274696, vel z: -0.409179
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.227185, vel z: -0.432970
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Speed: 228, speed x, y: 213, vel z: -0.453772, pos diff z: -0.723051, old speed: 230
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.175706, vel z: -0.460049
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.137141, vel z: -0.481400
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 1.095559, vel z: -0.505289
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Speed: 216, speed x, y: 196, vel z: -0.505289, pos diff z: -0.880964, old speed: 218
+[2025-07-20T20:55:46+0300] [Info] [AC debug] Dist: 299.831390, dist set: 448.720764, acSet[7]: -1, speed: 1, old pos x, y: 1137.361694, -1648.075805
+[2025-07-20T20:55:47+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.167660
+[2025-07-20T20:55:47+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.181954
+[2025-07-20T20:55:47+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.144223
+[2025-07-20T20:55:47+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.171336
+[2025-07-20T20:55:47+0300] [Info] [AC debug] Anim: 978, old anim: 978, weaponid: 0, spec act: 0, vel x, y: 0.000000, vel z: 0.138401
+[2025-07-20T20:55:48+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.870060, vel z: 0.149355
+[2025-07-20T20:55:48+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.891791, vel z: 0.186500
+[2025-07-20T20:55:48+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.870713, vel z: 0.145404
+[2025-07-20T20:55:48+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.849069, vel z: 0.101979
+[2025-07-20T20:55:48+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.876194, vel z: 0.155617
+[2025-07-20T20:55:48+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.889684, vel z: 0.200000
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.870849, vel z: 0.162987
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.846917, vel z: 0.114543
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.859366, vel z: 0.165238
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.857284, vel z: 0.160992
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.861962, vel z: 0.170538
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.872572, vel z: 0.191973
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.852765, vel z: 0.151712
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.860196, vel z: 0.165689
+[2025-07-20T20:55:49+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.864618, vel z: 0.173539
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.841915, vel z: 0.126877
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.878627, vel z: 0.174929
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.857500, vel z: 0.132785
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.881078, vel z: 0.165610
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.889941, vel z: 0.165117
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.900385, vel z: 0.157103
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.919477, vel z: -0.222400
+[2025-07-20T20:55:50+0300] [Info] [AC debug] Anim: 959, old anim: 959, weaponid: 0, spec act: 0, vel x, y: 0.923726, vel z: -0.218109
+[2025-07-20T20:55:58+0300] [Info] OnRuntimeError - 4
+[2025-07-20T20:55:58+0300] [Info] [debug] Run time error 4: "Array index out of bounds"
+[2025-07-20T20:55:58+0300] [Info] [debug]  Attempted to read/write array element at index 8 in array of size 5
+[2025-07-20T20:55:58+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:55:58+0300] [Info] [debug] #0 001262b8 in public get_skin_market (0) in <unknown>
+[2025-07-20T20:56:11+0300] [Info] [part] ionut1337 has left the server (0:1)
+[2025-07-20T20:57:04+0300] [Info] [connection] incoming connection: 127.0.0.1:50204 id: 0
+[2025-07-20T20:57:04+0300] [Info] [join] ionut1337 has joined the server (0:127.0.0.1)
+[2025-07-20T20:57:04+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:04+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:04+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:04+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:04+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:04+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:04+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:04+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:04+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:04+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:04+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:04+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:04+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:04+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:04+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:04+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:04+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:05+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:05+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:05+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:05+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:05+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:05+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:05+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:06+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:06+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:06+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:06+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:06+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:06+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:06+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:06+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:06+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:06+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:06+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:06+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:06+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:06+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:06+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:07+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T20:57:07+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:07+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T20:57:07+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (33994284) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T20:57:07+0300] [Info] [debug] #3 00173ef0 in ?? (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #4 0048b5ac in ?? (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #5 0040fb08 in ?? (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T20:57:07+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:07+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (0) in <unknown>
+[2025-07-20T20:57:10+0300] [Info] player tutorial 2
+[2025-07-20T20:57:49+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T20:57:49+0300] [Info] [debug]  Stack pointer (STK) is 0x206B564, heap pointer (HEA) is 0x206B870
+[2025-07-20T20:57:49+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:57:49+0300] [Info] [debug] #0 004bc570 in ?? (0, 89, 1, -1, 33994284) in <unknown>
+[2025-07-20T20:57:49+0300] [Info] [debug] #1 0003512c in public OnDialogResponse (0, 89, 1, -1, 33994284) in <unknown>
+[2025-07-20T20:57:49+0300] [Error] Stack/heap collision (insufficient stack size)
+[2025-07-20T20:58:53+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T20:58:53+0300] [Info] [debug]  Stack pointer (STK) is 0x206B580, heap pointer (HEA) is 0x206B894
+[2025-07-20T20:58:53+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:58:53+0300] [Info] [debug] #0 00142a38 in ?? (0, 17870764, 0) in <unknown>
+[2025-07-20T20:58:53+0300] [Info] [debug] #1 0005b090 in ?? (0, 33994284, 0) in <unknown>
+[2025-07-20T20:58:54+0300] [Info] [debug] #2 00060ab8 in ?? (0, 33994284) in <unknown>
+[2025-07-20T20:58:54+0300] [Info] [debug] #3 00035788 in public OnPlayerCommandText (0, 33994284) in <unknown>
+[2025-07-20T20:58:54+0300] [Error] Stack/heap collision (insufficient stack size)
+[2025-07-20T20:59:26+0300] [Info] Unknown command or variable: .
+[2025-07-20T20:59:27+0300] [Info] Unknown command or variable: .
+[2025-07-20T20:59:32+0300] [Warning] Insufficient specifiers given to `format`: "Idlewood" < 1
+[2025-07-20T20:59:32+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T20:59:32+0300] [Info] [debug]  Stack pointer (STK) is 0x206B1F4, heap pointer (HEA) is 0x206B870
+[2025-07-20T20:59:33+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T20:59:33+0300] [Info] [debug] #0 004b612c in ?? (0, 96, 1, -1, 33994284) in <unknown>
+[2025-07-20T20:59:33+0300] [Info] [debug] #1 0003512c in public OnDialogResponse (0, 96, 1, -1, 33994284) in <unknown>
+[2025-07-20T20:59:33+0300] [Error] Stack/heap collision (insufficient stack size)
+[2025-07-20T20:59:46+0300] [Warning] Insufficient specifiers given: "market - vehicles (sortare implicita)" does not format 1 parameters.
+[2025-07-20T21:00:11+0300] [Info] [debug] SyncTime - PayDay
+[2025-07-20T21:00:11+0300] [Info] [profiler] Dumping profiling statistics for gamemodes/main
+[2025-07-20T21:00:11+0300] [Info] [profiler] Total functions logged: 90 (native: 0, public: 90, other: 0)
+[2025-07-20T21:00:11+0300] [Info] [profiler] Total function calls logged: 5668
+[2025-07-20T21:00:11+0300] [Info] [profiler] Writing profile to gamemodes/main-profile.html
+[2025-07-20T21:02:07+0300] [Info]  
+[2025-07-20T21:02:07+0300] [Info] --------------------------------------
+[2025-07-20T21:02:07+0300] [Info]  Statistics anticheat AC
+[2025-07-20T21:02:07+0300] [Info]  Detected and prevented:
+[2025-07-20T21:02:07+0300] [Info]   104 cheating attempts
+[2025-07-20T21:02:07+0300] [Info]   0 hacking attempts
+[2025-07-20T21:02:07+0300] [Info]   0 crashing attempts
+[2025-07-20T21:02:07+0300] [Info]   0 flooding attempts
+[2025-07-20T21:02:07+0300] [Info]   0 attacks
+[2025-07-20T21:02:07+0300] [Info]  Total detected and punished 104 cheaters
+[2025-07-20T21:02:07+0300] [Info] --------------------------------------
+
+[2025-07-20T21:02:07+0300] [Info] [profiler] Stopped profiling gamemodes/main
+[2025-07-20T21:02:07+0300] [Info] [profiler] Dumping profiling statistics for gamemodes/main
+[2025-07-20T21:02:07+0300] [Info] [profiler] Total functions logged: 93 (native: 0, public: 93, other: 0)
+[2025-07-20T21:02:07+0300] [Info] [profiler] Total function calls logged: 6687
+[2025-07-20T21:02:07+0300] [Info] [profiler] Writing profile to gamemodes/main-profile.html
+[2025-07-20T21:02:20+0300] [Info]  
+[2025-07-20T21:02:20+0300] [Info]  
+[2025-07-20T21:02:20+0300] [Info]          ==============================================================
+[2025-07-20T21:02:20+0300] [Info]          |                                                            |
+[2025-07-20T21:02:20+0300] [Info]          |                                                            |
+[2025-07-20T21:02:20+0300] [Info]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[2025-07-20T21:02:20+0300] [Info]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[2025-07-20T21:02:20+0300] [Info]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[2025-07-20T21:02:20+0300] [Info]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[2025-07-20T21:02:20+0300] [Info]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |           Y:::::Y                    S:::::S   I::::I      |
+[2025-07-20T21:02:20+0300] [Info]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[2025-07-20T21:02:20+0300] [Info]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[2025-07-20T21:02:20+0300] [Info]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[2025-07-20T21:02:20+0300] [Info]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[2025-07-20T21:02:20+0300] [Info]          |                                                            |
+[2025-07-20T21:02:20+0300] [Info]          |                                                            |
+[2025-07-20T21:02:20+0300] [Info]          |                      (c) 2021 MPL v1.1                     |
+[2025-07-20T21:02:20+0300] [Info]          |            Alex "Y_Less" Cole and contributors.            |
+[2025-07-20T21:02:20+0300] [Info]          |                                                            |
+[2025-07-20T21:02:20+0300] [Info]          |                                                            |
+[2025-07-20T21:02:20+0300] [Info]          ==============================================================
+[2025-07-20T21:02:20+0300] [Info]  
+[2025-07-20T21:02:20+0300] [Info]  
+[2025-07-20T21:02:20+0300] [Info]  ========================================== 
+[2025-07-20T21:02:20+0300] [Info]  |                                        | 
+[2025-07-20T21:02:20+0300] [Info]  |  Missing YSI scriptfiles directories:  | 
+[2025-07-20T21:02:20+0300] [Info]  |                                        | 
+[2025-07-20T21:02:20+0300] [Info]  |      /scriptfiles/YSI/fixes/           | 
+[2025-07-20T21:02:20+0300] [Info]  |      /scriptfiles/YSI/temp/            | 
+[2025-07-20T21:02:20+0300] [Info]  |                                        | 
+[2025-07-20T21:02:20+0300] [Info]  ========================================== 
+[2025-07-20T21:02:20+0300] [Info]  |                                        | 
+[2025-07-20T21:02:20+0300] [Info]  |   Generating code, this may take a     | 
+[2025-07-20T21:02:20+0300] [Info]  |  little bit of time.  Note that this   | 
+[2025-07-20T21:02:20+0300] [Info]  |  code generation works best with the   | 
+[2025-07-20T21:02:20+0300] [Info]  |     JIT plugin, which you are not      | 
+[2025-07-20T21:02:20+0300] [Info]  |     currently using.  Get it here:     | 
+[2025-07-20T21:02:20+0300] [Info]  |                                        | 
+[2025-07-20T21:02:20+0300] [Info]  |       https://git.io/jit-plugin        | 
+[2025-07-20T21:02:20+0300] [Info]  |                                        | 
+[2025-07-20T21:02:20+0300] [Info]  |             Please wait...             | 
+[2025-07-20T21:02:21+0300] [Info]  |                                        | 
+[2025-07-20T21:02:21+0300] [Info]  |             Done in 1151ms!            | 
+[2025-07-20T21:02:21+0300] [Info]  |                                        | 
+[2025-07-20T21:02:21+0300] [Info]  ========================================== 
+[2025-07-20T21:02:21+0300] [Info] *** YSI Info: Script ID: 1
+[2025-07-20T21:02:21+0300] [Info]  |                                        | 
+[2025-07-20T21:02:21+0300] [Info]  | Server:      open.mp 1.2.0.2670 (W)    | 
+[2025-07-20T21:02:21+0300] [Info]  | Started:     20 Jul 2025 - 21:02:20    | 
+[2025-07-20T21:02:21+0300] [Info]  |                                        | 
+[2025-07-20T21:02:21+0300] [Info]  | Compiler:    3.10.11 (Windows)         | 
+[2025-07-20T21:02:21+0300] [Info]  | Includes:    open.mp v037030           | 
+[2025-07-20T21:02:21+0300] [Info]  | Codepage:    <none>                    | 
+[2025-07-20T21:02:21+0300] [Info]  | Built:       20 Jul 2025 - 21:01:50    | 
+[2025-07-20T21:02:21+0300] [Info]  |                                        | 
+[2025-07-20T21:02:21+0300] [Info]  | YSI:         v05.10.0006               | 
+[2025-07-20T21:02:21+0300] [Info]  | Master:      1                         | 
+[2025-07-20T21:02:21+0300] [Info]  |                                        | 
+[2025-07-20T21:02:21+0300] [Info]  | JIT:         <none>                    | 
+[2025-07-20T21:02:21+0300] [Info]  | Crashdetect: <found>                   | 
+[2025-07-20T21:02:21+0300] [Info]  |                                        | 
+[2025-07-20T21:02:21+0300] [Info]  ========================================== 
+[2025-07-20T21:02:21+0300] [Info]  
+[2025-07-20T21:02:21+0300] [Info]  
+[2025-07-20T21:02:21+0300] [Info] Tried to reload Map.
+[2025-07-20T21:02:21+0300] [Info] [MYSQL] Conexiunea cu baza de date a fost stabilita.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1582.00 and -1598.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1284.00 and -1296.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1027.00 and -1075.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1433.00 and -1481.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1435.00 and -1443.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1361.00 and -1377.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1238.00 and -1250.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1670.00 and -1718.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1417.00 and -1465.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1268.00 and -1276.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1927.00 and -1943.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1952.00 and -1964.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1850.00 and -1898.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1851.00 and -1899.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Warning] Gangzone Y co-ordinates -1924.00 and -1932.00 out of order, inverting.
+[2025-07-20T21:02:21+0300] [Info] [script] 30 turfs loaded
+[2025-07-20T21:02:21+0300] [Info] [profiler] Attached profiler to gamemodes/main
+[2025-07-20T21:02:21+0300] [Info] [profiler] Started profiling gamemodes/main
+[2025-07-20T21:02:21+0300] [Info] [script] 30 society loaded 
+[2025-07-20T21:02:21+0300] [Info] [script] 4 shop vehicle accessories
+[2025-07-20T21:02:21+0300] [Info] [script] 4 rent cars loaded 
+[2025-07-20T21:02:21+0300] [Info] [script] 100 accesory loaded
+[2025-07-20T21:02:21+0300] [Info] [script] skins loaded 129
+[2025-07-20T21:02:21+0300] [Info] [script] Au fost incarcate 71 cuvinte interzise din tabel.
+[2025-07-20T21:02:21+0300] [Info] [script] 25 houses loaded.
+[2025-07-20T21:02:21+0300] [Info] [script] Businesses loaded: 30
+[2025-07-20T21:02:21+0300] [Info] [script] Total clanturf-uri incarcate: 13.
+[2025-07-20T21:02:21+0300] [Info] [script] Total clan-uri incarcate: 0.
+[2025-07-20T21:02:21+0300] [Info] [script] 50 billboard loaded 
+[2025-07-20T21:02:21+0300] [Info] [script] eat stand loaded 2
+[2025-07-20T21:02:21+0300] [Info] [script] Rute loaded: 13
+[2025-07-20T21:02:21+0300] [Info] [script] Shop item loaded: 37
+[2025-07-20T21:02:21+0300] [Info] [script] Custom interior loaded: 35
+[2025-07-20T21:02:21+0300] [Info] [script] Shop furniture loaded: 81
+[2025-07-20T21:02:21+0300] [Info] [script] Shop decoration loaded: 43
+[2025-07-20T21:02:21+0300] [Info] [script] 22 price server loaded
+[2025-07-20T21:02:21+0300] [Info] [script] 29 report server loaded
+[2025-07-20T21:02:21+0300] [Info] [script] 25 system server loaded
+[2025-07-20T21:02:21+0300] [Info] [script] 9 faction get vehicles.
+[2025-07-20T21:02:21+0300] [Info] [script] House furniture loaded: 0
+[2025-07-20T21:02:21+0300] [Info] [script] House decoration loaded: 0
+[2025-07-20T21:02:36+0300] [Info] player tutorial 2
+[2025-07-20T21:02:54+0300] [Info] [part] ionut1337 has left the server (0:2)
+[2025-07-20T21:03:21+0300] [Info] [connection] incoming connection: 127.0.0.1:61215 id: 0
+[2025-07-20T21:03:21+0300] [Info] [join] ionut1337 has joined the server (0:127.0.0.1)
+[2025-07-20T21:03:21+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:21+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:21+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:21+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:21+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:21+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:21+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:21+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:21+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:21+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:21+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:21+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:21+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:21+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:22+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:22+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:22+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:22+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:22+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:22+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:22+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:22+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:22+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:22+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:22+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:22+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:22+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:22+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:23+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:23+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:23+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:23+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:23+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:23+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:23+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:23+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:23+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:23+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:23+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:23+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:23+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:24+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:24+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:24+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:24+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:24+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:24+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:24+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:24+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:24+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:24+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:24+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:25+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:25+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:25+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:25+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:25+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:25+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:25+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:25+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:25+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:25+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:25+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:25+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:26+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:26+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:26+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:26+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:26+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:26+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:26+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:26+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:26+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:26+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:26+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:26+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:26+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:27+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:27+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:27+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:27+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:27+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:27+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:27+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:27+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:27+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:27+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:27+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:27+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:27+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:28+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:28+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:28+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:28+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:28+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:28+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:28+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:28+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:28+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:29+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:29+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:29+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:29+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:29+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:29+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:29+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:29+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:29+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:29+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:30+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:30+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:30+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:30+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:30+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:30+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:30+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:30+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:30+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:30+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:30+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:30+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:30+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:30+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:30+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:31+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:31+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:31+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:31+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:31+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:31+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:31+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:31+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:31+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:31+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:31+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:31+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:31+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:32+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:32+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:32+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:32+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:32+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:32+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:32+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:32+0300] [Info] Streamer_GetArrayData: Invalid ID specified.
+[2025-07-20T21:03:32+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:03:32+0300] [Info] [debug] #0 native PrintAmxBacktrace () in crashdetect.DLL
+[2025-07-20T21:03:32+0300] [Info] [debug] #1 000c372c in public Streamer_OnPluginError (error[]=@0206b62c "Streamer_GetArrayData: Invalid ID specified.") at main.pwn:58
+[2025-07-20T21:03:32+0300] [Info] [debug] #2 native Streamer_GetArrayData () in streamer.DLL
+[2025-07-20T21:03:32+0300] [Info] [debug] #3 00173ef0 in stop_work_farm (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\server_modular/sisteme/job/farmer.inc:33
+[2025-07-20T21:03:32+0300] [Info] [debug] #4 0048b5ac in stop_work (playerid=0) at main.pwn:10499
+[2025-07-20T21:03:32+0300] [Info] [debug] #5 0040fb08 in ?? (playerid=0) at main.pwn:4880
+[2025-07-20T21:03:33+0300] [Info] [debug] #6 00035ab0 in public SSCANF_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:03:33+0300] [Info] [debug] #7 00074218 in public Hook_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\sscanf2.inc:1129
+[2025-07-20T21:03:33+0300] [Info] [debug] #8 native CallLocalFunction () in Pawn.dll
+[2025-07-20T21:03:33+0300] [Info] [debug] #9 00066dcc in public Timers_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\beaZone.inc:75
+[2025-07-20T21:03:33+0300] [Info] [debug] #10 00029280 in public Iter_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Coding\y_timers\y_timers_impl.inc:219
+[2025-07-20T21:03:33+0300] [Info] [debug] #11 0000fbbc in public ScriptInit_OnPlayerConnect (0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\y_foreach_iterators.inc:702
+[2025-07-20T21:03:33+0300] [Info] [debug] #12 0000c5cc in public Android_OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\../y_utils/y_utils_ip.inc:101
+[2025-07-20T21:03:33+0300] [Info] [debug] #13 00009f68 in public OnPlayerConnect (playerid=0) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\..\..\YSI_Players\y_android\y_android_entry.inc:167
+[2025-07-20T21:03:36+0300] [Info] player tutorial 2
+[2025-07-20T21:03:53+0300] [Warning] Insufficient specifiers given: "market - vehicles (sortare implicita)" does not format 1 parameters.
+[2025-07-20T21:04:06+0300] [Info] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[2025-07-20T21:04:06+0300] [Info] [debug]  Stack pointer (STK) is 0x206B264, heap pointer (HEA) is 0x206B870
+[2025-07-20T21:04:06+0300] [Info] [debug] AMX backtrace:
+[2025-07-20T21:04:06+0300] [Info] [debug] #0 004bc570 in OnDialogResponse (playerid=0, dialogid=89, response=1, listitem=-1, inputtext[]=@0206b62c "") at main.pwn:12970
+[2025-07-20T21:04:06+0300] [Info] [debug] #1 0003512c in public OnDialogResponse (0, 89, 1, -1, 33994284) at C:\Users\eloquence\Desktop\inception\qawno\include\YSI_Visual\y_commands\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen_impl.inc:157
+[2025-07-20T21:04:06+0300] [Error] Stack/heap collision (insufficient stack size)
+[2025-07-20T21:17:30+0300] [Info]  
+[2025-07-20T21:17:30+0300] [Info] --------------------------------------
+[2025-07-20T21:17:30+0300] [Info]  Statistics anticheat AC
+[2025-07-20T21:17:30+0300] [Info]  Detected and prevented:
+[2025-07-20T21:17:30+0300] [Info]   0 cheating attempts
+[2025-07-20T21:17:30+0300] [Info]   0 hacking attempts
+[2025-07-20T21:17:30+0300] [Info]   0 crashing attempts
+[2025-07-20T21:17:30+0300] [Info]   0 flooding attempts
+[2025-07-20T21:17:30+0300] [Info]   0 attacks
+[2025-07-20T21:17:30+0300] [Info]  Total detected and punished 0 cheaters
+[2025-07-20T21:17:30+0300] [Info] --------------------------------------
+
+[2025-07-20T21:17:30+0300] [Info] [profiler] Stopped profiling gamemodes/main
+[2025-07-20T21:17:30+0300] [Info] [profiler] Dumping profiling statistics for gamemodes/main
+[2025-07-20T21:17:30+0300] [Info] [profiler] Total functions logged: 86 (native: 0, public: 86, other: 0)
+[2025-07-20T21:17:30+0300] [Info] [profiler] Total function calls logged: 8268
+[2025-07-20T21:17:30+0300] [Info] [profiler] Writing profile to gamemodes/main-profile.html
+[2025-07-20T21:17:30+0300] [Info]   CTime Plugin v0.1.0.1 by RyDeR` unloaded
+[2025-07-20T21:17:30+0300] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2025-07-20T21:17:30+0300] [Info] plugin.mysql: Unloading plugin...

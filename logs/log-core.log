@@ -1,0 +1,10 @@
+[7/20/2025 1:45:52 AM] [INFO] received Windows console close event; shutting log-core down
+[7/20/2025 1:44:35 PM] [INFO] received Windows console close event; shutting log-core down
+[7/20/2025 1:59:10 PM] [INFO] received Windows console close event; shutting log-core down
+[7/20/2025 2:38:00 PM] [INFO] received Windows console close event; shutting log-core down
+[7/20/2025 3:32:05 PM] [INFO] received Windows console close event; shutting log-core down
+[7/20/2025 4:31:50 PM] [INFO] received Windows console close event; shutting log-core down
+[7/20/2025 8:34:12 PM] [ERROR] exception 0XC0000005 (ACCESS_VIOLATION) from Vectored Exception Handler catched; shutting log-core down
+[7/20/2025 8:35:55 PM] [ERROR] exception 0XC0000005 (ACCESS_VIOLATION) from Vectored Exception Handler catched; shutting log-core down
+[7/20/2025 8:53:06 PM] [INFO] received Windows console close event; shutting log-core down
+[7/20/2025 9:17:30 PM] [INFO] received Windows console close event; shutting log-core down
